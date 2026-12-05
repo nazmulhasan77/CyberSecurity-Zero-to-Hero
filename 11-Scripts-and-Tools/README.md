@@ -23,6 +23,10 @@ Educational Python scripts (standard library only — no `pip install` required)
   ```bash
   python log_analyzer.py samples/sample_auth.log -n 10
   ```
+- [cyber_quiz.py](./cyber_quiz.py) — Interactive terminal quiz for Ports, OSI layers, Windows Event IDs, and Nmap.
+  ```bash
+  python cyber_quiz.py -n 5
+  ```
 
 ## Sample Data ([samples/](./samples/))
 - `samples/sample_auth.log` — Practice log file for `log_analyzer.py`.

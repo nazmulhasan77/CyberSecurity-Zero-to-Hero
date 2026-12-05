@@ -1,0 +1,53 @@
+name: Repo Quality & Link Check
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Syntax & Smoke Test Python Scripts
+        run: |
+          python -m compileall 11-Scripts-and-Tools
+          python 11-Scripts-and-Tools/hash_tool.py "CyberSecurity" -a sha256
+          python 11-Scripts-and-Tools/log_analyzer.py 11-Scripts-and-Tools/samples/sample_auth.log -n 5
+          python 11-Scripts-and-Tools/cyber_quiz.py --check
+
+      - name: Check Local Markdown Links
+        run: |
+          python -c "
+          import os, re, urllib.parse
+          broken = []
+          for root, _, files in os.walk('.'):
+              if '.git' in root:
+                  continue
+              for f in files:
+                  if not f.endswith('.md'):
+                      continue
+                  md_path = os.path.join(root, f)
+                  txt = open(md_path, encoding='utf-8', errors='ignore').read()
+                  for m in re.finditer(r'(?<!!)\[[^\]]+\]\(([^)#]+)', txt):
+                      target = urllib.parse.unquote(m.group(1).strip())
+                      if not target or target.startswith(('http://', 'https://', 'mailto:', 'data:')):
+                          continue
+                      resolved = os.path.normpath(os.path.join(root, target))
+                      if not os.path.exists(resolved):
+                          broken.append(f'{md_path} -> {target}')
+          if broken:
+              print('Broken links found:')
+              for b in broken:
+                  print(' ', b)
+              raise SystemExit(1)
+          print('All local Markdown links verified!')
+          "

@@ -1,8 +1,9 @@
 # CyberSecurity — Basic to Advanced
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![CI Check](https://github.com/nazmulhasan77/CyberSecurity-Zero-to-Hero/actions/workflows/ci.yml/badge.svg)](https://github.com/nazmulhasan77/CyberSecurity-Zero-to-Hero/actions/workflows/ci.yml)
 ![Modules](https://img.shields.io/badge/Modules-14-blue.svg)
-![Languages](https://img.shields.io/badge/Notes-EN%20%26%20BN-orange.svg)
+[![Bengali Guide](https://img.shields.io/badge/README-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-orange.svg)](./README_BN.md)
 ![Focus](https://img.shields.io/badge/Focus-OffSec%20%7C%20BlueTeam%20%7C%20CTF-red.svg)
 
 > A complete, structured Cyber Security learning repository from **Fundamentals** to **Advanced** — featuring study notes (English & Bengali), OWASP Top 10, tool guides, YARA/Sigma detection rules, CTF master guides, lab templates, and educational Python security scripts.
