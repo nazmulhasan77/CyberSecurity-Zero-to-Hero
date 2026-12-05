@@ -22,9 +22,11 @@
 | 09 | [09-Cheatsheets](./09-Cheatsheets/) | Reference | Nmap, Linux/Windows PrivEsc, Web/Burp, Wireshark |
 | 10 | [10-Labs-and-Writeups](./10-Labs-and-Writeups/) | Practice | CTF & Machine Writeup Templates |
 | 11 | [11-Scripts-and-Tools](./11-Scripts-and-Tools/) | Practice | Educational Python Security Scripts |
+| 12 | [12-Cloud-and-Container-Security](./12-Cloud-and-Container-Security/) | Intermediate → Advanced | AWS/Azure IAM, S3, Docker & Container Security |
 
 ---
 
 ## Additional Files
+- [PROGRESS.md](./PROGRESS.md) — Personal learning progress checklist.
 - [RESOURCES.md](./RESOURCES.md) — Practice platforms, frameworks, and certifications roadmap.
 - [CONTRIBUTING.md](./CONTRIBUTING.md) — How to add notes, writeups, and scripts.
