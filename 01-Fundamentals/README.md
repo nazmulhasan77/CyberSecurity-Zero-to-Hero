@@ -1,8 +1,12 @@
 # 01 - Fundamentals
 
-Core building blocks every cybersecurity practitioner must master before moving to offensive or defensive security.
+Core building blocks every cybersecurity practitioner must master before moving to offensive or defensive security (aligned with Pre-Security & Cyber Security 101).
 
 ## Contents
-1. [01-Networking-Basics.md](./01-Networking-Basics.md) — OSI/TCP-IP models, ports, protocols, DNS, HTTP/HTTPS, subnetting.
-2. [02-Linux-and-Windows-CLI.md](./02-Linux-and-Windows-CLI.md) — Essential terminal commands, permissions, processes, and services.
+1. [01-Networking-Basics.md](./01-Networking-Basics.md) — OSI/TCP-IP models, LAN, packets & frames, ports, protocols, subnetting.
+2. [02-Linux-and-Windows-CLI.md](./02-Linux-and-Windows-CLI.md) — Essential Linux & Windows terminal commands, permissions, processes, and services.
 3. [03-Security-Principles.md](./03-Security-Principles.md) — CIA Triad, AAA, Zero Trust, Risk Management.
+4. [04-Computer-and-OS-Fundamentals.md](./04-Computer-and-OS-Fundamentals.md) — Hardware, client-server model, virtualisation, cloud computing, and OS basics.
+5. [05-Software-and-Data-Basics.md](./05-Software-and-Data-Basics.md) — Data representation, encoding (Base64/Hex/ASCII), Python/JS/SQL basics.
+6. [06-How-The-Web-Works.md](./06-How-The-Web-Works.md) — DNS in detail, HTTP/HTTPS in detail, and how websites work.
+7. [07-Cyber-Careers-and-Paths.md](./07-Cyber-Careers-and-Paths.md) — Offensive vs Defensive security and career paths.
