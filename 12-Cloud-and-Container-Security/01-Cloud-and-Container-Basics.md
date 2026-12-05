@@ -1,14 +1,30 @@
 # Cloud & Container Security Basics
 
-## Cloud Security (AWS / Azure / GCP)
-- **Shared Responsibility Model**: Cloud provider secures *the cloud* (physical, hypervisor); you secure *in the cloud* (IAM, data, configs).
-- **IAM (Identity & Access Management)**: Enforce **Least Privilege**, MFA on root/admin accounts, and avoid hardcoded access keys.
-- **Common Misconfigurations**:
-  - Publicly readable S3 buckets / Storage blobs.
-  - Overly permissive Security Groups (`0.0.0.0/0` on SSH/RDP).
-  - Unencrypted databases or exposed metadata endpoints (`169.254.169.254`).
+## 1. Cloud Shared Responsibility Model
+- **Cloud Provider (AWS/Azure/GCP)** secures **of the cloud**: physical data centers, networking hardware, hypervisors.
+- **Customer (You)** secures **in the cloud**: IAM permissions, OS patching (IaaS), encryption, bucket policies, security groups, and application code.
 
-## Container & Docker Security
-- Never run containers as `root` (`USER nonroot` in `Dockerfile`).
-- Use minimal base images (`alpine`, `distroless`) and scan images with **Trivy** (`trivy image <name>`).
-- Avoid `--privileged` mode and mounting `/var/run/docker.sock` inside untrusted containers.
+---
+
+## 2. IAM & Cloud Misconfigurations
+- **Principle of Least Privilege**: Grant only the exact permissions (`s3:GetObject`) needed — avoid `"Action": "*", "Resource": "*"` policies.
+- **Root Account Hardening**: Enable hardware/virtual MFA on root, never create access keys for root.
+- **Top Cloud Risks**:
+  - Publicly accessible S3 buckets / Azure Blobs exposing backups or PII.
+  - Security Groups allowing `0.0.0.0/0` on `22` (SSH), `3389` (RDP), or `3306`/`5432` (databases).
+  - SSRF against **Instance Metadata Service (IMDSv1)** at `http://169.254.169.254/latest/meta-data/iam/security-credentials/` — **Mitigation**: Enforce **IMDSv2** (requires session token via `PUT`).
+  - Hardcoded AWS keys (`AKIA...`) committed to GitHub.
+
+---
+
+## 3. Docker & Kubernetes Security
+- **Non-Root Containers**: Always specify a non-root `USER` in your `Dockerfile`.
+- **Minimal Base Images**: Prefer `distroless` or `alpine` to reduce attack surface and CVEs.
+- **Image Scanning**: Scan images in CI/CD before deployment:
+  ```bash
+  trivy image myapp:latest
+  ```
+- **Dangerous Flags to Avoid**:
+  - `--privileged`: Gives the container full host kernel/device access (trivial container escape).
+  - Mounting `/var/run/docker.sock`: Lets anyone inside the container control the host Docker daemon (`root` equivalent).
+- **Kubernetes Hardening**: Use **RBAC**, **NetworkPolicies** (default-deny pod-to-pod traffic), and **Pod Security Standards (Restricted)**.

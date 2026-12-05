@@ -1,13 +1,24 @@
-# Burp Suite
+# Burp Suite — Complete Guide
 
 - **Official Link**: https://portswigger.net/burp
-- **Category**: Web Application Security Testing Proxy
-- **Install**: https://portswigger.net/burp/communitydownload (Community Edition is free)
+- **Free Training Labs**: https://portswigger.net/web-security
+- **Category**: Web Application Intercepting Proxy & Security Scanner
+- **Install**: Pre-installed on Kali Linux (`burpsuite`) or download Community Edition from PortSwigger.
 
-## Core Modules & Workflow
-1. **Proxy**: Intercepts HTTP/HTTPS traffic between browser and server (default `127.0.0.1:8080`). Install Burp's CA certificate (`http://burpsuite`) in your browser to inspect HTTPS.
-2. **Target (Site Map)**: Automatically maps discovered endpoints, parameters, and responses.
-3. **Repeater (`Ctrl+R`)**: Manually modify and resend individual HTTP requests to test for SQLi, XSS, IDOR, SSRF, and auth bypasses.
-4. **Intruder (`Ctrl+I`)**: Automated fuzzing and brute-forcing of parameters, headers, or credentials.
-5. **Decoder**: Encode/decode Base64, URL, Hex, HTML, and Gzip.
-6. **Comparer**: Diff two responses (e.g., valid vs invalid login).
+---
+
+## 1. Initial Setup (Browser + HTTPS Interception)
+1. Start Burp → **Proxy → Proxy settings** → verify listener on `127.0.0.1:8080`.
+2. Configure Firefox (or FoxyProxy extension) to proxy HTTP/HTTPS through `127.0.0.1:8080`.
+3. Visit `http://burpsuite` in the proxied browser, download **CA Certificate**, and import it into Firefox (*Settings → Privacy & Security → Certificates → View Certificates → Authorities → Import* → trust for websites).
+
+---
+
+## 2. Essential Tabs & Shortcuts
+- **Proxy → Intercept (`Ctrl+T` / Toggle)**: Pause live requests before they reach the server to tamper parameters, headers, or cookies.
+- **Proxy → HTTP History**: Full searchable log of every request/response.
+- **Target → Site Map & Scope**: Right-click target domain → *Add to scope* (and filter HTTP History to *Show only in-scope items*).
+- **Repeater (`Ctrl+R`)**: Send any request to Repeater to manually tweak parameters/headers and compare responses (`SQLi`, `IDOR`, `SSRF`, `XSS`, `JWT`).
+- **Intruder (`Ctrl+I`)**: Automated payload insertion (Sniper, Battering Ram, Pitchfork, Cluster Bomb) for fuzzing IDs, pins, or parameters.
+- **Decoder**: Instantly Base64/URL/Hex/HTML encode or decode strings.
+- **Comparer**: Highlight exact byte/word differences between two HTTP responses (great for Blind SQLi or Auth checks).

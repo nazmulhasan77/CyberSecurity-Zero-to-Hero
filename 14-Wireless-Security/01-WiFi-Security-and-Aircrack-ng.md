@@ -1,25 +1,35 @@
 # Wi-Fi Security & Aircrack-ng Basics
 
 > [!IMPORTANT]
-> Only audit wireless networks you own or have explicit written permission to test.
+> Only audit wireless networks you own or have explicit written authorization to test.
 
-## Wireless Encryption Standards
-- **WEP**: Broken (RC4 key reuse) — never use.
-- **WPA / WPA2-PSK**: Uses 4-way handshake; vulnerable to offline dictionary attacks if the passphrase is weak, and KRACK (unpatched clients).
-- **WPA2/WPA3-Enterprise (802.1X)**: Uses RADIUS server + per-user credentials/certificates (recommended for organizations).
-- **WPA3-Personal (SAE)**: Protects against offline dictionary attacks and provides forward secrecy.
+---
 
-## Authorized Assessment Workflow (`aircrack-ng` suite)
+## 1. Wireless Security Standards
+- **WEP (Wired Equivalent Privacy)**: Completely broken due to short 24-bit RC4 Initialization Vectors (crackable in minutes). Never use.
+- **WPA / WPA2-PSK (Pre-Shared Key)**: Uses a **4-Way Handshake** (EAPOL) to authenticate clients. Does not send the password over the air, but an attacker capturing the handshake (or PMKID) can run an **offline dictionary/brute-force attack**.
+- **WPA2 / WPA3-Enterprise (802.1X)**: Uses a RADIUS server for per-user authentication (username/password or client certificates) — standard for corporate networks.
+- **WPA3-Personal (SAE - Simultaneous Authentication of Equals)**: Replaces PSK with Dragonfly handshake, preventing offline dictionary attacks and providing forward secrecy.
+
+---
+
+## 2. Authorized Wireless Audit Workflow (`aircrack-ng`)
+Requires a Wi-Fi adapter supporting **Monitor Mode** and **Packet Injection** (e.g., Alfa AWUS036ACH).
 ```bash
-# 1. Enable monitor mode on wireless interface
+# 1. Kill interfering network processes & enable monitor mode
+sudo airmon-ng check kill
 sudo airmon-ng start wlan0
 
-# 2. Capture nearby APs & clients
+# 2. Scan nearby Access Points (BSSID, Channel, Encryption) and connected clients
 sudo airodump-ng wlan0mon
 
-# 3. Capture 4-way handshake on target channel/BSSID
-sudo airodump-ng -c 6 --bssid <AP_MAC> -w capture wlan0mon
+# 3. Lock onto target AP channel & BSSID to capture the 4-way handshake
+sudo airodump-ng -c 6 --bssid AA:BB:CC:DD:EE:FF -w handshake wlan0mon
 
-# 4. Offline wordlist audit on captured handshake
-aircrack-ng -w /usr/share/wordlists/rockyou.txt capture-01.cap
+# 4. (Optional, authorized test) Send deauth frame to force client reconnection & handshake
+sudo aireplay-ng -0 3 -a AA:BB:CC:DD:EE:FF -c 11:22:33:44:55:66 wlan0mon
+
+# 5. Audit captured handshake strength offline
+aircrack-ng -w /usr/share/wordlists/rockyou.txt handshake-01.cap
+# Or convert to .hc22000 for GPU cracking with Hashcat (-m 22000)
 ```
