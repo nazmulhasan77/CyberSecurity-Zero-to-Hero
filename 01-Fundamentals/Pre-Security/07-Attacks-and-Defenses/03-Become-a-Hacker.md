@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Become a Hacker
 Premium room
 
@@ -29,8 +8,8 @@ easy
 
 30 min
 
-79,139Share your achievementHelpSave Room485 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1What Is Offensive Security?
+79,139Room completed: 100%
+### 
 
 Offensive Security focuses on proactively testing systems by attempting to break into them, with the goal of identifying weaknesses before real attackers can exploit them. If you’ve been working through the Pre Security path, you’ve already built a solid foundation in how computers, networks, and web technologies work. In this room, you’ll take the next step and start applying that knowledge from an attacker’s perspective.
 
@@ -43,13 +22,12 @@ In offensive security, you start with questions: What is exposed? What can be ac
 - Identify next steps and learning paths to continue your offensive security journey
 ## Prerequisites
 
-This room is beginner-friendly and does not require any prior knowledge of hacking (penetration testing); however, a basic understanding of how computers work and some familiarity with using a command-line interface (CLI) will help you feel more comfortable during the hands-on tasks.
+This room is beginner-friendly and does not require any prior knowledge of hacking (penetration testing); however, a basic understanding of how computers work and some familiarity with using a command-line interface () will help you feel more comfortable during the hands-on tasks.
 - Inside a Computer System
-- Linux CLI BasicsAnswer the questions below
+-  CLI BasicsAnswer the questions below
 
-I understand the learning objectives and am ready to learn about Offensive Security!Correct Answer
-###  Task 2Finding WeaknessesTask includes website
-View Site
+I understand the learning objectives and am ready to learn about Offensive Security!
+### 
 
 Before we begin our ethical hacking exercise, it is important to understand some common terminology you'll encounter throughout the room and in your cyber security learning journey. In our exercise, you'll interact with a web application and begin thinking like an attacker, safely and responsibly. This approach is known as offensive security. Rather than waiting for attackers to strike, offensive security professionals proactively test systems to find weaknesses before malicious hackers do.
 
@@ -72,6 +50,8 @@ After months of working on his business idea, Mike is finally ready to launch hi
 
 In the upper-right half of the split-screen, you can see a simulated browser window displaying the URL `http://www.onlineshop.thm/`, as shown in the figure below.
 
+![A screenshot of the online shop from the static site practical showing the URL http://www.onlineshop.thm/.](https://cdn-images.tryhackme.com/user-uploads/616945d482ef350052080da1/room-content/616945d482ef350052080da1-1766465415864.svg)
+
 In the lower right half, you can access a simulated terminal, as seen below, to use the available security tools later in this exercise.Terminal
 
 ```
@@ -89,6 +69,8 @@ Remember, Mike has asked you to assess his web application and spot any weakness
 - `login`
 - `admin`
 
+![A screenshot of the online shop from the static site practical showing the url http://www.onlineshop.thm/ and an arrow with the text “Test Your Pages Here”.](https://cdn-images.tryhackme.com/user-uploads/616945d482ef350052080da1/room-content/616945d482ef350052080da1-1766465555791.svg)
+
 Using Automated Tools
 
 That approach worked great, and you should have been able to identify the hidden page successfully. Entering URLs manually is not a big deal if you have a limited number of pages to test, but what if you have a long list of potential pages? One tool in an ethical hacker's arsenal is Gobuster. This tool runs in the terminal and automates the scanning for web pages. Head to the terminal in the bottom half of your split-screen view and enter the following command.
@@ -101,18 +83,22 @@ The command above is made up of the following parts:
 - `gobuster` The command-line tool used to perform the discovery of web content
 - `dir` Specifies the directory and file enumeration mode, which attempts to discover hidden directories and files on a web server
 - `--url http://www.onlineshop.thm/` Sets the target website that Gobuster will scan
-- `-w /usr/share/wordlists/dirbuster/directory-list.txt` Specifies the wordlistGobuster will use to guess directory and file names
+- `-w /usr/share/wordlists/dirbuster/directory-list.txt` Specifies the  will use to guess directory and file names
+
+![A screenshot of the terminal window from the static site practical with an arrow and the text “Enter Your Command Here”.](https://cdn-images.tryhackme.com/user-uploads/616945d482ef350052080da1/room-content/616945d482ef350052080da1-1766465555806.svg)
 
 Answer the questions below
 
-Using the manual or automated methods described above, what hidden web page did you discover?Correct Answer
+Using the manual or automated methods described above, what hidden web page did you discover?
 
-Based on your Gobuster scan results, what status code is returned when accessing the hidden page?Correct Answer
-###  Task 3Exploiting Weaknesses
+Based on your Gobuster scan results, what status code is returned when accessing the hidden page?
+### 
 
 Part of ethical hacking involves learning how to chain weaknesses together. A single weakness may not seem like a critical issue on its own, but when combined with other weaknesses, it can lead to serious consequences. Think of security weaknesses like a line of dominoes. One domino falling on its own doesn’t cause much damage. But when the dominoes are placed close together, knocking over just one can trigger a chain reaction that brings them all down.
 
 In the previous task, discovering a hidden login page was that first domino. On its own, a hidden page might not seem dangerous, but it can become far more serious when combined with other weaknesses, such as weak passwords. Ethical hackers search for and demonstrate these chained weaknesses, showing how minor issues can align to produce a greater impact.
+
+![An illustration of a line of dominoes in which half are falling down representing security weaknesses.](https://cdn-images.tryhackme.com/user-uploads/616945d482ef350052080da1/room-content/616945d482ef350052080da1-1769596746454.png)
 
 ## Think Like a Hacker
 
@@ -132,6 +118,8 @@ Attackers are often interested in gaining valid credentials, such as usernames a
 - Further attack opportunities: Authenticated access can expose other vulnerabilities, allowing attackers to expand their access or move deeper into the application
 
 In the previous task, you discovered a hidden page that allows registered users to sign in. While this page may appear harmless, exposing authentication functionality can allow attackers to attempt unauthorized access. In this task, you'll attempt to exploit this weakness by testing whether the login mechanism can be abused.
+
+![A screenshot of the /login page from the static site practical.](https://cdn-images.tryhackme.com/user-uploads/616945d482ef350052080da1/room-content/616945d482ef350052080da1-1766465848929.svg)
 
 ## Getting Hands-On
 
@@ -157,21 +145,21 @@ The command above is made up of the following parts:
 - `-l admin` Attempts to log in using the username `admin`
 - `-P passlist.txt` Specifies the password list to try
 - `www.onlineshop.thm` Sets the target website
-- `http-post-form` Indicates that this is an HTTP POST request form
+- `http-post-form` Indicates that this is an  POST request form
 - `"/login:username=^USER^&password=^PASS^:F=incorrect"` Specifies how the login request is sent and how Hydra determines whether a login attempt has failed
 - `-V` Enables verbose output, which displays each username and password attempted
 
-The command arguments listed above may seem overwhelming at first, but there’s no need to fully understand how they are constructed yet. For now, simply run the command and examine the resulting output to observe how Hydra tests each password in the wordlist to locate valid credentials. The valid password is on the second-to-last line of the results. Much faster than attempting them manually!
+The command arguments listed above may seem overwhelming at first, but there’s no need to fully understand how they are constructed yet. For now, simply run the command and examine the resulting output to observe how  tests each password in the wordlist to locate valid credentials. The valid password is on the second-to-last line of the results. Much faster than attempting them manually!
 
 Whether you used the manual method of testing each password individually or let an automated tool handle it for you, you should now have the `admin` password. Congratulations! You’ve completed your first ethical hacking exercise by identifying and exploiting weaknesses within Mike’s web application.Answer the questions below
 
-Using either manual testing or an automated dictionary attack, what password did you discover for the `admin` user?Correct Answer
+Using either manual testing or an automated dictionary attack, what password did you discover for the `admin` user?
 
-After logging in using the password found, what secret message is displayed on the page?Correct Answer
+After logging in using the password found, what secret message is displayed on the page?
 
 Review the output of your Hydra dictionary attack.
-How many failed password attempts were made before the correct password was found?Correct Answer
-###  Task 4Where to Go From Here
+How many failed password attempts were made before the correct password was found?
+### 
 
 In this room, you learned about the role of ethical hackers, became familiar with key terminology and hacking methodologies, and gained hands-on experience using real security tools used by professional red teamers to help secure a web application.
 ## Key Terminology
@@ -182,7 +170,7 @@ In this room, you learned about the role of ethical hackers, became familiar wit
 - Enumeration: Collecting details about a system, users, and services to find weak points
 - Credentials: Login details such as usernames and passwords that unlock access
 - Authentication: The step that checks if someone or something is really who they claim to be when logging in
-- Dictionary attack: Trying a predefined wordlist to guess a password or username
+- Dictionary attack: Trying a predefined  to guess a password or username
 ## What Is Next
 
 Learning a new discipline can be intimidating, and it’s often hard to know where to start. After completing this room and the Pre Security path, you’ve built a solid foundation for your cyber security learning journey, and now you may be thinking about how to continue in a manageable, sustainable way.
@@ -201,8 +189,8 @@ Further Learning
 If you're interested in learning more about what other opportunities there are within the broad field of cyber security, you are encouraged to walk through Become a Defender, which will outline the defensive techniques used by professionals to secure an organization's infrastructure. From there, you can explore additional learning paths that align with your interests, whether that’s offense, defense, or building broader foundations.
 - Cyber Security 101
 - Jr Penetration Tester
-- SOC Level 1Answer the questions below
+-  Level 1Answer the questions below
 
-Complete the room and continue on your cyber learning journey!Correct Answer
+Complete the room and continue on your cyber learning journey!
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

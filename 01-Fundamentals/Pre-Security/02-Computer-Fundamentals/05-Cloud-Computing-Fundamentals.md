@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Cloud Computing Fundamentals
 Premium room
 
@@ -29,19 +8,21 @@ easy
 
 30 min
 
-121,098Share your achievementStart AttackBoxHelpSave Room629 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1Introduction
+121,098Room completed: 100%
+### 
 
 Imagine you have a fantastic idea for an app that helps students practice cyber security, and you host it on your own computer in your country. But what can you do when users from other parts of the world try to access it and experience lag? What if many students connect at the same time, or your computer is turned off? These limits make it hard for the app to grow.
 That's when cloud computing comes to play and solves these problems!
 
 The cloud is built on top of technologies you already learned, like virtualization and containers. These enable running many applications efficiently on shared infrastructure and quickly creating or changing environments when needed.
 
+![Illustration of multiple devices connected to a Cloud.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1768314442980.svg)
+
 In this room, we will explore the basics of cloud computing and how this impacts the way modern applications are built, deployed, and used every day.
 ## Learning Objectives
 
 - What is cloud computing
-- Service models of cloud (IaaS, PaaS, SaaS)
+- Service models of cloud (, , )
 - Cloud Types (Private/Public/Hybrid)
 - Benefits of cloud computing
 - How big companies are using the cloud
@@ -49,13 +30,16 @@ In this room, we will explore the basics of cloud computing and how this impacts
 
 - Virtualisation Basics roomAnswer the questions below
 
-Let's go!Correct Answer
-###  Task 2Cloud Computing Overview
+Let's go!
+### 
 
 Cloud computing is the perfect solution for the challenges in the application you’ve designed, such as moving your files from a single laptop to online storage that you can access anywhere. Instead of running your app on one computer in one country, the cloud lets you use computing resources over the internet. This makes your application easier to access, more reliable, and ready to grow as more students start using it.
 ## How Servers Evolved to Cloud
 
 Before we start diving into cloud details, it’s helpful to understand that cloud computing did not appear suddenly. It is the result of many years of changes in how servers were used and managed. At each step, businesses looked for ways to reduce costs, use resources more efficiently, and make their applications easier to run and scale. The timeline below shows this evolution, from physical servers to the cloud we use today:
+
+![Timeline illustrating the evolution from physical servers to the modern cloud era.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1768314591776.svg)
+
 ## Cloud Benefits and Characteristics
 
 After seeing how applications evolved from physical servers to the cloud, it's becoming clear why cloud computing is so widely used today. The cloud was designed to address common problems, including limited capacity, high costs, and slow growth.
@@ -80,17 +64,19 @@ Let’s start with the deployment types you can choose for a cloud environment:
 Just like there are different ways to deploy a cloud environment, there are also different ways to use cloud services. Depending on your experience and needs, you can choose the level of responsibility that fits your application.
 
 Let’s look at the main cloud service models:
-- Infrastructure as a Service (IaaS): You rent basic computing resources such as virtual servers, storage, and networking. You are responsible for managing the operating system and your application, while the provider manages the physical hardware.
-- Platform as a Service (PaaS): The cloud provider manages the infrastructure and the operating system. You focus on building, deploying, and running your application without worrying about servers.
-- Software as a Service (SaaS): You use a complete application over the internet. The provider manages everything, and you access the software through a browser or app, for example, Gmail or Zoom.
+- Infrastructure as a Service (): You rent basic computing resources such as virtual servers, storage, and networking. You are responsible for managing the operating system and your application, while the provider manages the physical hardware.
+- Platform as a Service (): The cloud provider manages the infrastructure and the operating system. You focus on building, deploying, and running your application without worrying about servers.
+- Software as a Service (): You use a complete application over the internet. The provider manages everything, and you access the software through a browser or app, for example, Gmail or Zoom.
 
 Think of cloud service models like different ways of renting a place to live:
 
+![An analogy image showing how cloud service models can be compared to renting an apartment.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1765978997643.png)
+
 ## Major Cloud Vendors
 
-There are several cloud vendors offering a variety of services, but Amazon Web Services (AWS) is the industry leader, with the most extensive offerings and global reach. Other well-known cloud providers include:
+There are several cloud vendors offering a variety of services, but Amazon Web Services () is the industry leader, with the most extensive offerings and global reach. Other well-known cloud providers include:
 - Microsoft Azure: A strong competitor, especially in enterprise and hybrid cloud environments.
-- Google Cloud Platform (GCP): Known for powerful data analytics, AI, and machine learning tools.
+- Google Cloud Platform (GCP): Known for powerful data analytics, , and machine learning tools.
 - Alibaba Cloud: A major player in Asia, offering competitive cloud services globally.
 - IBM Cloud: Focuses on hybrid cloud and AI-driven solutions for businesses.
 - Oracle Cloud: Focuses on enterprise applications and databases.
@@ -107,17 +93,17 @@ These companies use the cloud because it lets them scale easily, reduce costs, s
 
 Next, you’ll apply these same ideas by deploying your cyber security training app in a simulated cloud environment!Answer the questions below
 
-What is the characteristic of cloud environments that enables you to handle an unexpected increase in access to your application?Correct Answer
+What is the characteristic of cloud environments that enables you to handle an unexpected increase in access to your application?
 
-What is the most common type of cloud deployment used?Correct Answer
+What is the most common type of cloud deployment used?
 
-Suppose you want to deploy an application to the internet, focusing only on application development and leaving infrastructure to others. What type of cloud service is the best?Correct Answer
-###  Task 3Deploying a Cloud InstanceTask includes website
+Suppose you want to deploy an application to the internet, focusing only on application development and leaving infrastructure to others. What type of cloud service is the best?
+### 
 
 So far, you’ve learned what cloud computing is and why companies use it. Now it’s time to see those ideas in action by deploying a cloud environment to launch your cyber security app training!
-In this exercise, you’ll use a cloud interface similar to the AWS platform. The goal is not to memorize buttons, but to understand how cloud resources are easily created and managed in a real-world scenario.
+In this exercise, you’ll use a cloud interface similar to the  platform. The goal is not to memorize buttons, but to understand how cloud resources are easily created and managed in a real-world scenario.
 
-Open the Cloud Console site by clicking the `View Site` button below, and let's create your cloud environment!View Site
+Open the Cloud Console site by clicking the `View Site` button below, and let's create your cloud environment!
 ## Basic Cloud Terminology
 
 To complete this exercise, you only need to understand a few basic concepts from AWS:
@@ -132,6 +118,8 @@ You will create three virtual computers (EC2 instances) to host your cyber secur
 
 First, you need to choose a region where your resources will live. You can do it in the top right of your screen:
 
+![Screenshot of the cloud management application highlighting how to pick a region in the top right side of the interface.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769689077096.png)
+
 A region represents a geographical location, for example, Europe or North America.
 ## Creating Lab Machines
 
@@ -140,6 +128,8 @@ First, let's create your application interface machine. Set the following config
 - Instance Name: `application-interface`
 - Instance Type: `t3.micro`
 - Status: `running`
+
+![Screenshot of the Create Lab Machine block, highlighting how to create the new lab machine.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769689354092.png)
 
 Now, let's create two testing computers for users to practice their cyber security skills.
 Since these are test machines, let's use a more powerful instance type: `m5.large`.
@@ -156,29 +146,37 @@ Machine 2:
 
 After creating the two new machines, your `Instances` block should look like this:
 
+![Screenshot of the Instances section highlighting the new cloud instances created.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769689354098.png)
+
 ## Billing Analysis
 
 Let's analyze how much credit is costing our environment by navigating to the `Billing` section at the bottom of the page.
 There, you can check how much each type of instance is costing you, as well as the total.
 
+![Screenshot of Billing section, highlighting the monthly cost per instance and the total cost.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769689649927.png)
+
 Currently, you are still developing your application, so users have not yet accessed your platform. We can optimize costs by stopping the two study machines and reviewing the new cost of your environment.
 
 Go to the `Instances` block and click the `Stop` button for both `study-machine-1` and `study-machine-2`.
 
+![Screenshot of the Instaces block, highlighting the Stop button.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769689649941.png)
+
 Go back to the `Billing` section, and you should see that your cost was reduced considerably:
+
+![Screenshot of Billigin block, highlighting the cost reduction.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769689649933.png)
 
 This exercise is a clear example of how easily you can change and manage your costs in a cloud environment.
 
 Answer the following questions to conclude your learning about cloud computing!Answer the questions below
 
-What is the total cost of credits of the entire environment if `study-machine-1` and `study-machine-2` are stopped?Correct Answer
+What is the total cost of credits of the entire environment if `study-machine-1` and `study-machine-2` are stopped?
 
-How many credits does an `m5.large` EC2 instance cost per month?Correct Answer
+How many credits does an `m5.large` EC2 instance cost per month?
 
-What is the total cost of credits if onlythe new instances we created are running?Correct Answer
+What is the total cost of credits if onlythe new instances we created are running?
 
-What would be the total running cost of the entire environment if you add a third `t3a.small` study machine?Correct Answer
-###  Task 4Conclusion
+What would be the total running cost of the entire environment if you add a third `t3a.small` study machine?
+### 
 
 In this room, you explored the core ideas behind cloud computing and how it enables flexible, scalable, and cost-effective access to computing resources.
 ## Key Terminology
@@ -190,13 +188,13 @@ Cloud services you access over the internet that many people and companies share
 A cloud built just for one company, so they have more control and security.
 - Hybrid Cloud
 A mix of public and private clouds that can work together and share data.
-- IaaS
+- 
 A service where you rent basic computer parts like servers and storage from the cloud.
-- PaaS
+- 
 A service that gives you a ready-to-use environment to build and run apps without managing servers.
-- SaaS
+- 
 Software you use online without installing anything, like Gmail or Zoom.
-- EC2
+- 
 Amazon’s cloud computers that you can quickly create, use, and resize whenever you need them.
 
 We also concluded that the key benefits of cloud computing are:
@@ -208,8 +206,8 @@ We also concluded that the key benefits of cloud computing are:
 - Global access
 ## Further Learning
 
-You are now ready to explore the next key area: Operating Systems. In the Operating Systems Introduction room, you will learn how OS components manage hardware, processes, memory, and security. This knowledge is essential for understanding how cloud systems run applications behind the scenes!Answer the questions below
+You are now ready to explore the next key area: Operating Systems. In the Operating Systems Introduction room, you will learn how  components manage hardware, processes, memory, and security. This knowledge is essential for understanding how cloud systems run applications behind the scenes!Answer the questions below
 
-I'm ready for the next module!Correct Answer
+I'm ready for the next module!
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

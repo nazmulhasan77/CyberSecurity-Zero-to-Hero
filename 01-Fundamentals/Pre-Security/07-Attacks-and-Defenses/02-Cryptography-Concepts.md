@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Cryptography Concepts
 
 This room provides an understanding of cryptography in our everyday digital encounters.
@@ -28,13 +7,15 @@ easy
 
 60 min
 
-104,440Share your achievementHelpSave Room578 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1Introduction
+104,440Room completed: 100%
+### 
 Opening question: When you see the little padlock icon in your browser's address bar, what's actually stopping someone from reading or modifying your data as it travels across the internet?
+
+![Side-by-side comparison of plaintext and ciphertext communication.](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1768817690734.png)
 
 ## Why Cryptography Matters
 
-Remember the CIA Triad from the last room? Confidentiality, integrity, and availability are the three pillars of cyber security. We saw how attackers try to break these through disclosure, alteration, and destruction.
+Remember the  Triad from the last room? Confidentiality, , and availability are the three pillars of cyber security. We saw how attackers try to break these through disclosure, alteration, and destruction.
 
 Now here's the practical question: how do we actually protect secrets and detect tampering in the real world? That's where cryptography comes in.
 ## A Real-World Scenario
@@ -56,9 +37,9 @@ Before jumping into this room, you should have completed all the previous module
 - CIA Triad
 - Data EncodingAnswer the questions below
 
-Let's get started.Correct Answer
-###  Task 2Hiding Information - Symmetric EncryptionTask includes website
-View SiteOpening question: If someone's listening to every single piece of data travelling between two people, how can those two people still share secrets?
+Let's get started.
+### 
+Opening question: If someone's listening to every single piece of data travelling between two people, how can those two people still share secrets?
 ## Understanding the Basics
 
 Before we jump into symmetric encryption, let's define the core terms we'll use throughout this room:
@@ -79,9 +60,13 @@ Real-world cryptography is way more sophisticated than what we'll use here. But 
 
 Encryption process: plaintext + encryption algorithm + key → ciphertext
 
+![Block diagram of encryption using a secret key](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1771331232484.png)
+
 and then
 
 Decryption process: ciphertext + decryptiong algorithm + key → plaintext
+
+![Block diagram of decryption using a secret key](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1771331232460.png)
 
 ## The Lockbox Analogy
 
@@ -104,6 +89,8 @@ Here's what she does:
 When Bob gets the box, he uses his copy of the same key to unlock it and read the message. Anyone who intercepts the box along the way sees a locked metal box. Without the key, it's useless. The message stays private.
 
 That's symmetric encryption in a nutshell: one key locks the box, the same key unlocks it.
+
+![Illustration of symmetric encryption. Alice and Bob each hold a matching key. Alice sends a locked box labeled "CIPHERTEXT" through a cloud filled with masked attackers. A white arrow shows the box reaching Bob, who can open it with his copy of the same key.](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1768818141131.png)
 
 ## Plaintext versus Ciphertext
 
@@ -133,6 +120,8 @@ The Caesar cipher is named after Julius Caesar, who reportedly used this techniq
 How It Works
 
 The Caesar cipher shifts each letter in your message by a fixed number of positions in the alphabet. That fixed number is your key.
+
+![A Caesar cipher wheel showing how letters are shifted by a key of +3. The outer ring lists the plaintext alphabet, and the inner ring shows the corresponding ciphertext letters three positions ahead.](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1768818141229.png)
 
 Let's say the key is 3:
 - `A` shifts forward 3 spots to become `D`
@@ -169,7 +158,7 @@ If someone intercepts `KHOOR` but doesn't know the key, they'd have to try all 2
 
 Here's the thing: The Caesar cipher is not secure and is never used in real systems. It's way too easy to compromise and decrypt messages. We're using it here purely because it's simple to understand and shows you how keys and algorithms work together.
 
-Real algorithms like AES (Advanced Encryption Standard) are vastly more complex and secure. But they follow the same basic idea: algorithm + key + plaintext → ciphertext.
+Real algorithms like  (Advanced Encryption Standard) are vastly more complex and secure. But they follow the same basic idea: algorithm + key + plaintext → ciphertext.
 ## Symmetric Encryption Explained
 
 The Caesar cipher is an example of symmetric encryption. This means that:
@@ -206,8 +195,8 @@ Remember: this is purely educational. Real systems don't use the Caesar cipher b
 
 Click the "View Site" button below to launch the game.
 
-After you finish all the levels, you'll get a flag. Submit that flag for Question 1 below.Answer the questions belowWhat's the flag you received after completing all levels of the Secret Message Rescue game?Correct AnswerUsing the Caesar cipher with a key of 5, what does `CYBER` become when encoded? (Uppercase, no spaces.)Correct AnswerUsing the Caesar cipher, find the correct key and decode the following secret message: `FVZCYR PNRFNE PVCURE`.Correct Answer
-###  Task 3Sharing Keys Safely: Asymmetric Encryption
+After you finish all the levels, you'll get a flag. Submit that flag for Question 1 below.Answer the questions belowWhat's the flag you received after completing all levels of the Secret Message Rescue game?Using the Caesar cipher with a key of 5, what does `CYBER` become when encoded? (Uppercase, no spaces.)Using the Caesar cipher, find the correct key and decode the following secret message: `FVZCYR PNRFNE PVCURE`.
+### 
 Opening question: If Alice and Bob have never met and can't safely send a key over the internet, how can they start encrypting messages to each other?
 ## The Key Distribution Problem
 
@@ -231,6 +220,8 @@ Here's the clever part:
 The two keys are connected by some serious maths, but it would take an ordinary computer hundreds or even thousands of years to recover the private key from the public key. This computational difficulty is what makes asymmetric encryption secure.
 ## The Mailbox Analogy
 
+![Illustration of asymmetric encryption. Alice places an envelope into a public mailbox labeled “Public Key (Anyone can use this).” Bob kneels beside it holding a key labeled “Private Key (Only Bob can open this),” representing the use of different keys for encryption and decryption](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1768818761779.png)
+
 Let us use a physical mailbox on a street corner as an example:
 - The mail slot at the top is the public key. Anyone walking by can drop off a letter. It's completely open and accessible.
 - The locked door at the front is the private key. Only the mailbox owner has the key to open it and grab the letters.
@@ -250,6 +241,8 @@ With asymmetric encryption, Alice and Bob don't need to share a secret key befor
 - Bob receives it and decrypts it using his private key.
 
 At no point did they need to exchange a key over the network secretly. The only key that travelled publicly was Bob's public key, which isn't secret by design. That's the solution to the key distribution problem.
+
+![Alice and Bob using a public and private key pair to exchange messages](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1771331968602.png)
 
 ## Real-world Use: HTTPS
 
@@ -286,8 +279,12 @@ You can peek at the certificate for any HTTPS site right now. These steps can gu
 - Look for something like "Certificate", "Connection is secure", or "View certificate".
 - A window opens showing details like: 
 - Issued to: The website's domain.
-- Issued by: The CA that signed it.
+- Issued by: The  that signed it.
 - Valid from / Valid until: The certificate's expiration dates.
+
+![Accessing TryHackMe's certificate details](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1768812516907.gif)
+
+![Certificate details for tryhackme.com](https://cdn-images.tryhackme.com/user-uploads/5fc2847e1bbebc03aa89fbf2/room-content/5fc2847e1bbebc03aa89fbf2-1768811284432.png)
 
 This is how your browser knows it's talking to the real website and not an attacker's fake version.
 ## Symmetric vs Asymmetric: Side by Side
@@ -300,18 +297,18 @@ In practice, real systems use both:
 
 This is how HTTPS, VPNs, and encrypted messaging apps all operate.Answer the questions below
 
-In asymmetric encryption, which key stays secret?Correct Answer
+In asymmetric encryption, which key stays secret?
 
-With asymmetric encryption, Alice can encrypt a message using Bob's public key, and only Bob's private key can decrypt it. Yay or Nay?Correct Answer
+With asymmetric encryption, Alice can encrypt a message using Bob's public key, and only Bob's private key can decrypt it. Yay or Nay?
 
-What problem does asymmetric solve that symmetric cannot?Correct Answer
+What problem does asymmetric solve that symmetric cannot?
 
-After initial asymmetric exchange in HTTPS, what encryption type handles bulk data?Correct Answer
-###  Task 4Conclusion
+After initial asymmetric exchange in HTTPS, what encryption type handles bulk data?
+### 
 
 ## What We've Covered
 
-In this room, we explored the basics of cryptography and its role in protecting confidentiality—one of the three pillars of the CIA Triad. We covered the core ideas:
+In this room, we explored the basics of cryptography and its role in protecting confidentiality—one of the three pillars of the  Triad. We covered the core ideas:
 - Plaintext is what you can read. Ciphertext is scrambled gibberish.
 - A key is the secret that controls scrambling and unscrambling.
 - An algorithm is the public method for using the key.
@@ -326,7 +323,7 @@ We also saw how real systems combine both types:
 
 That combo is what protects your passwords, banking details, and messages when you see that padlock in your browser.
 
-Cryptography is one of the most critical tools in a defender's arsenal. It protects confidentiality and integrity, and it's the backbone of almost every secure system you use online. But it's not magic. It's one layer in a much bigger security picture that includes:
+Cryptography is one of the most critical tools in a defender's arsenal. It protects confidentiality and , and it's the backbone of almost every secure system you use online. But it's not magic. It's one layer in a much bigger security picture that includes:
 - Strong password practices.
 - Secure key storage.
 - User awareness and training.
@@ -338,6 +335,6 @@ Understanding how crypto works and where it can fail helps you think more carefu
 
 In the upcoming rooms of this module, Become a Hacker and Become a Defender, you will learn about the interesting concepts of offensive and defensive security with some fun exercises.Answer the questions below
 
-I've completed the room!Correct Answer
+I've completed the room!
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

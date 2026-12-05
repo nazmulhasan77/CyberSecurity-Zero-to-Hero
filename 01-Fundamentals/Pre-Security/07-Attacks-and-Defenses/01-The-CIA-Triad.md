@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # The CIA Triad
 
 Understand the CIA Triad and how it shapes cyber security mindset.
@@ -28,35 +7,45 @@ easy
 
 30 min
 
-116,624Share your achievementStart AttackBoxHelpSave Room579 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1Introduction
+116,624
+
+![User profile photo.](https://secure.gravatar.com/avatar/aa3398b4b997b4d7974d5e7f2d507d6a.jpg?s=200&d=robohash&r=x)
+
+Room completed: 100%
+### 
 
 Now that we have gained the mandatory knowledge of the digital world, including the fundamentals of computers, operating systems, software, networks, and the web in the previous rooms, let's start our journey into cyber security and learn how to protect this digital world.
 
 We often hear that cyber security protects the systems, networks, and applications from attacks. But have you ever wondered what cyber security protects inside the digital world? Cyber security focuses on protecting three key aspects, which we will learn in this room. At the end of the room, we will also get a hands-on exercise to validate our knowledge.
 
+![Image of the CIA Triad.](https://cdn-images.tryhackme.com/user-uploads/6645aa8c024f7893371eb7ac/room-content/6645aa8c024f7893371eb7ac-1768547897969.svg)
+
 ## Learning Objectives
 
 By the end of this room, we will be able to:
 - Understand the pillars of cyber security
-- Understand the purpose of Confidentiality, Integrity, and Availability
+- Understand the purpose of Confidentiality, , and Availability
 - Recognize Confidentiality, Integrity, and Availability in simple scenarios
 - Make decisions to preserve these core aspects of cyber security
 ## Prerequisites
 
 Before beginning this room, it is recommended to complete all previous modules in this path.Answer the questions below
 
-I am ready to start!Correct Answer
-###  Task 2Understanding the CIA Triad 
+I am ready to start!
+### 
 
 In the past, most information was stored on physical papers. Today, the same information is stored as digital data on systems and communicated over the networks. Without having proper security in place, this digital data can suffer serious consequences. It can be exposed to the wrong people, modified without permission, or unavailable when needed most. So, protecting this digital data has become a core requirement for government, organizations, and individuals.
 
+![Image of data transferred from one place to another and modified during the transfer.](https://cdn-images.tryhackme.com/user-uploads/6645aa8c024f7893371eb7ac/room-content/6645aa8c024f7893371eb7ac-1768547997615.svg)
+
 However, security does not simply mean stopping attacks or having security tools in place. In cyber security, being secure means ensuring specific conditions for the digital data. These conditions are the key aspects around which the security revolves.
 - Confidentiality
-- Integrity
+- 
 - Availability
 
-Together, these three principles explain what cyber security actually protects. These principles are known as the CIA Triad. Pretty much everything you would encounter during your journey through cyber security would revolve around them. You would either defend or attack the digital data to ensure these pillars remain intact. 
+Together, these three principles explain what cyber security actually protects. These principles are known as the  Triad. Pretty much everything you would encounter during your journey through cyber security would revolve around them. You would either defend or attack the digital data to ensure these pillars remain intact. 
+
+![Image of the CIA Triad with a system between it.](https://cdn-images.tryhackme.com/user-uploads/6645aa8c024f7893371eb7ac/room-content/6645aa8c024f7893371eb7ac-1768547997341.svg)
 
 Let's discuss each of these in detail, using real-world analogies.
 ## Confidentiality
@@ -101,19 +90,18 @@ Yes
 
 In the next task, we will learn how cyber security professionals use the CIA Triad. We will also solve a fun exercise to test our understanding of the CIA Triad.Answer the questions below
 
-Which pillar of the CIA focuses on preventing unauthorized modification of data?Correct Answer
+Which pillar of the CIA focuses on preventing unauthorized modification of data?
 
-Which pillar of the CIA focuses on preventing unauthorized access to data?Correct Answer
+Which pillar of the CIA focuses on preventing unauthorized access to data?
 
-Which CIA pillar ensures data is available to users when needed?Correct Answer
+Which CIA pillar ensures data is available to users when needed?
 
-Which CIA pillar gets impacted if the data becomes untrustworthy?Correct Answer
+Which CIA pillar gets impacted if the data becomes untrustworthy?
 
-What is the term used collectively for all these pillars?Correct Answer
-###  Task 3The Security MindsetTask includes website
-View Site
+What is the term used collectively for all these pillars?
+### 
 
-By now, you have learned about the CIA Triad (Confidentiality, Integrity, and Availability) and how each of its pillars play their role in protecting the digital information. However, CIA is not just a set of definitions, it's a security mindset of cyber security professionals. When a security incident occurs, it is often explained in terms of what was affected. Security professionals generally by asking questions like:
+By now, you have learned about the  Triad (Confidentiality, , and Availability) and how each of its pillars play their role in protecting the digital information. However, CIA is not just a set of definitions, it's a security mindset of cyber security professionals. When a security incident occurs, it is often explained in terms of what was affected. Security professionals generally by asking questions like:
 
 Was sensitive data exposed to unauthorized individuals?
 
@@ -128,22 +116,22 @@ You are attending a cyber security workshop. As part of engagement exercises, th
 
 In this exercise, you are given nine different security incidents. You have to read them carefully and one by one. After that, you have to determine which part of the CIA triad is affected by them. Drag and drop the incidents in the area they affect the most. Answer the questions below
 
-What is the flag received after solving the exercise?Correct Answer
+What is the flag received after solving the exercise?
 
-CIA Triad is not just a set of definitions; it's a mindset. What type of mindset is it?Correct Answer
-###  Task 4Conclusion
+CIA Triad is not just a set of definitions; it's a mindset. What type of mindset is it?
+### 
 
 Well done! 
 
 This room marks your first step into cybersecurity. You have learned a very important thing: What exactly do we protect in cyber security?
 
-By understanding the CIA Triad, you have gained the knowledge of a core cyber security mindset, which is the foundation of many cyber security concepts you will encounter as you continue your journey in this field. 
+By understanding the  Triad, you have gained the knowledge of a core cyber security mindset, which is the foundation of many cyber security concepts you will encounter as you continue your journey in this field. 
 ## Key Terminology
 
 Let’s recap the core terms you’ve learned. These definitions will help solidify your understanding before moving on to further learning.
 - Confidentiality
 Ensuring digital information is not available to unauthorized individuals.
-- Integrity
+- 
 Ensuring digital information is not modified without permission.
 - Availability
 Ensuring digital information is not unavailable when needed.
@@ -151,6 +139,6 @@ Ensuring digital information is not unavailable when needed.
 
 In the following rooms of this module, you will learn some other interesting areas of cyber security with some fun exercises. Answer the questions below
 
-Complete this room.Correct Answer
+Complete this room.
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

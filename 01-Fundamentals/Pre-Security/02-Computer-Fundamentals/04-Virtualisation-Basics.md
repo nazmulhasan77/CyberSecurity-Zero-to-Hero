@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Virtualisation Basics
 Premium room
 
@@ -29,13 +8,15 @@ easy
 
 30 min
 
-128,936Share your achievementStart AttackBoxHelpSave Room769 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1Introduction
+128,936Room completed: 100%
+### 
 
 In previous rooms, you learned what the components of a computer are and how they communicate with each other. In this room, you will learn how companies have optimized these computer components to reduce costs and build flexible, scalable systems that power the modern internet through a concept known as virtualization.
 
 Have you ever considered how expensive and inefficient it would be if every piece of software or every website required its own physical server? 
 Virtualization was created to solve exactly this problem.
+
+![Illustration with multiple virtual computers pointing to a physical server.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1768332020993.svg)
 
 Your manager asked for help on improving the hardware utilization of a computer that hosts a website. Let's explore the concept of virtualization and help your manager!
 ## Learning Objectives
@@ -51,8 +32,8 @@ Before you start, we recommend that you complete the following rooms:
 - Computer Types (coming soon)
 - Client-Server Basics (coming soon)Answer the questions below
 
-Let's go!Correct Answer
-###  Task 2Virtualization Overview
+Let's go!
+### 
 
 Before the concept of virtualization, the rule of thumb in IT was:
 “One server = one application.”
@@ -61,11 +42,13 @@ In the early days, digital services were run on physical machines, and each mach
 
 This meant that if a company wanted to run a website, a database, an email service, and an internal app, they would need separate physical servers for each one. The problems were obvious:
 - High cost: Buying multiple physical servers is expensive, not just the hardware, but also electricity, cooling, maintenance, and data center space.
-- Low utilization: Most applications don’t use the server’s full capacity. Many servers stayed at 5–20% usage, wasting CPU, memory, and storage resources.
+- Low utilization: Most applications don’t use the server’s full capacity. Many servers stayed at 5–20% usage, wasting , memory, and storage resources.
 - Slow deployment: Setting up new physical servers could take days or weeks.
 - Hard to scale: If an application suddenly needed more resources, you often had to buy yet another server.
 
 In short, companies were paying a lot for hardware that wasn’t being fully utilized.
+
+![Illustration of how costly it was to have multiple physical servers for each application.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1768332164435.svg)
 
 ## The Need for Sharing Hardware Safely and Efficiently
 
@@ -85,18 +68,18 @@ Now imagine dividing the building into separate apartments:
 - Different people can live independently without bothering each other.
 - They all share the building’s main structure: electricity, water, and elevators, making it cheaper and more efficient for everyone.
 
+![Illustration of building analogy. The first building has multiple empty apartments, indicating the wasted resources. The other building has a building manager, representing the hypervisor and multiple apartments, representing the lab machines.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1768332333428.svg)
+
 This is virtualization:
 - The building = the physical server
 - The apartments = lab machines
 - The tenants = applications or operating systems
 - The building manager = the hypervisor (the software that divides the building safely)
 
-Each virtual computer, known as a Lab Machine (VM), acts as an independent system with its own operating system, apps, and settings, even though they all share the same physical hardware underneath.Answer the questions belowWhat does virtualization enable multiple applications to share?
+Each virtual computer, known as a Lab Machine (), acts as an independent system with its own operating system, apps, and settings, even though they all share the same physical hardware underneath.Answer the questions belowWhat does virtualization enable multiple applications to share?
 
-Correct Answer
-
-What is the name of the software that manages the resources for each lab machine?Correct Answer
-###  Task 3Virtualization Components
+What is the name of the software that manages the resources for each lab machine?
+### 
 
 ## Hypervisor (The Building Manager)
 
@@ -104,7 +87,7 @@ A hypervisor is the core technology behind virtualization. It's the software tha
 
 It is a special piece of software that:
 - Divides a physical computer into multiple virtual ones.
-- Gives each lab machine its own share of CPU, memory, and storage.
+- Gives each lab machine its own share of , memory, and storage.
 - Keeps everything isolated and safe.
 - Manages the lifecycle of lab machines (start, stop, pause, clone, delete).
 
@@ -112,25 +95,25 @@ Hypervisors have two main types of implementation, each of which is used for spe
 - Type 1 hypervisors run directly on the physical hardware, making them fast, efficient, and ideal for servers and professional environments.
 - Type 2 hypervisors run within an existing operating system, making them easier to install and ideal for learning, testing, or small setups.
 
-Below is a table showing which use case is best suited to each hypervisor type. The use cases can run on both hypervisor types, but it's not the best approach given the main objectives of each.Use CaseType 1Type 2Test Malicious FilesXProduction ServerXDatabase ServerXSoftware TestingXKali LinuxXData CenterX
+Below is a table showing which use case is best suited to each hypervisor type. The use cases can run on both hypervisor types, but it's not the best approach given the main objectives of each.Use CaseType 1Type 2Test Malicious FilesXProduction ServerXDatabase ServerXSoftware TestingXKali XData CenterX
 
 When using virtualization to test malicious files, care should be taken to ensure that the host machine does not become infected by the malware being tested in the guest machine. One approach is to use different operating systems for the guest and host machines, or to isolate the guest machine so that it does not communicate with the host.
 ## Lab Machines (The Apartments)
 
-A Lab Machine (VM) is a virtual computer created by the hypervisor.
+A Lab Machine () is a virtual computer created by the hypervisor.
 Even though it’s virtual, it behaves as a real machine:
-- It has its own virtual CPU, RAM, storage, and network.
+- It has its own virtual CPU, , storage, and network.
 - It can run any operating system (Windows, Linux, etc.).
 - It’s completely isolated from other VMs. This means that if one VM breaks, the others continue to work.
 
 You can deploy VMs on your own computer using tools such as Oracle VirtualBox and VMware Workstation. This type of software acts as a type 2 hypervisor and lets you run multiple operating systems, such as Windows, Linux, and macOS.
 
 Since you have learned what a hypervisor and VM are, let's take some examples where you might need them:
-- You need to work on a different OS like Kali Linux, but you can't buy another whole system, so you install a hypervisor and run a Kali Linux VM on it.
+- You need to work on a different  like Kali Linux, but you can't buy another whole system, so you install a hypervisor and run a Kali Linux VM on it.
 - You want to test whether a file is malicious, so you set up an isolated lab machine to protect your main computer from being infected.
 ## Containers (The Rooms Inside the Apartment)
 
-A container is a lightweight, isolated environment that runs a single application and all the necessary components to support it. Instead of bringing a whole separate operating system, a container borrows the core of the existing system by running on the kernel, which is the part of an operating system that communicates with the hardware and manages resources such as memory and running programs.
+A  is a lightweight, isolated environment that runs a single application and all the necessary components to support it. Instead of bringing a whole separate operating system, a container borrows the core of the existing system by running on the kernel, which is the part of an operating system that communicates with the hardware and manages resources such as memory and running programs.
 
 Because containers share this kernel, they start quickly and use fewer resources than full lab machines, but it also means they must match the host system’s type. For example, you can’t run a Windows container on a Linux machine.
 
@@ -145,19 +128,21 @@ Docker is an open-source software platform that simplifies the process of buildi
 
 The image below illustrates the relationship between Hypervisors, VMs, and containers:
 
+![Diagram showing a physical server with a hypervisor, two lab machines, and two containers running inside one VM.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1768334101349.png)
+
 In summary, VMs provide the “full apartment” with maximum separation and flexibility, while containers offer lightweight “rooms” ideal for scalable, fast-deploying applications.Answer the questions below
 
-Suppose a user wants to deploy a study lab on their machine to practice some exercises for a cyber security certification. Which type of hypervisor will they use?Correct Answer
+Suppose a user wants to deploy a study lab on their machine to practice some exercises for a cyber security certification. Which type of hypervisor will they use?
 
-Suppose a company wants to host multiple small applications in the same lab machine. What should they use?Correct Answer
-###  Task 4Managing Virtual MachinesTask includes website
+Suppose a company wants to host multiple small applications in the same lab machine. What should they use?
+### 
 
 After learning about virtualization, you were hired to be responsible for the virtual environment for AutoGalo, a company that has recently started using lab machines.
 In this company, they use an application called Virtualization Manager. This application provides a clear view of the overall status of an entire virtualization environment, providing details of each virtualized instance and the physical hosts. It also enables you to run actions and manage the VMs you create.
 
 Your manager has asked you to investigate an issue with the email service. Essentially, everyone in the company stopped receiving emails today, and no one knows what happened.
 
-Open the Virtualization Manager site by clicking the `View Site` button below, and let's investigate!View Site
+Open the Virtualization Manager site by clicking the `View Site` button below, and let's investigate!
 ## Analyzing Lab Machine States
 
 In the home screen, you should see three main sections:
@@ -167,14 +152,20 @@ In the home screen, you should see three main sections:
 
 Go to the Lab Machines section and look for the VM with the name `Mail-SERVER`:
 
+![Lab Machine section screenshot highlighting the Mal-SERVER machine.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769627061577.png)
+
 Looks like this lab machine has entered an `Error` state. Let's try rerunning this VM using the `Blue Square Button` to restart it.
+
+![Lab Machines section screenshot highlighting the restart button.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769627880929.png)
 
 After running again, it appears to be working correctly, with no errors!
 ## Creating a Lab Machine
 
-As part of your routine, you create lab machines for other teams. After resolving the email server issue, you received a task to create a VM to support the marketing team's website.
+As part of your routine, you create lab machines for other teams. After resolving the email server issue, you received a task to create a  to support the marketing team's website.
 
 Now, let's create a VM to host their marketing website. In the Lab Machines section, locate the `+ Create VM` button on the top right side of the Lab Machines section and click on it.
+
+![Lab Machines section screenshot highlighting the "+ Create VM" button.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769627936591.png)
 
 You should fill out the form with how much hardware your lab machine will be using:
 - Name: `Marketing-VM`
@@ -184,27 +175,35 @@ You should fill out the form with how much hardware your lab machine will be usi
 
 Then click on `Create VM`
 
+![Screenshot of the form to create a VM.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769628042792.png)
+
 Now, at the top of the list of Lab Machines, you should see your created VM:
+
+![Lab Machines section screenshot highlighting the new Marketing-VM created.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769628042769.png)
 
 ## Analyzing Hardware Usage
 
 Another routine task you have is to manage the health of the physical servers and report status to your manager. Go to the Hosts section at the bottom of the page:
+
+![Screenshot of Hosts section.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769628126413.png)
 
 By analyzing it, we can identify:
 - `HV-PROD-01` has the capacity to host more VMs.
 - `HV-PROD-02` is almost operating at 100% of its capacity, and we might need to report this!
 - `HV-BACKUP-01` is disconnected and does not host any VMs.
 
+![Hosts section screenshot highlighting the insights mentioned above.](https://cdn-images.tryhackme.com/user-uploads/68dac5d6d4d4f23175b3296f/room-content/68dac5d6d4d4f23175b3296f-1769723834930.png)
+
 Now, answer the following task questions to conclude your shift as the responsible for virtualization in AutoGalo!Answer the questions below
 
-What is the name of the lab machine that has been running for the longest time?Correct Answer
+What is the name of the lab machine that has been running for the longest time?
 
-What is the name of the lab machine that is using the biggest amount of memory?Correct Answer
+What is the name of the lab machine that is using the biggest amount of memory?
 
-How many VMs are in the running state after you solved the issue on `Mail-SERVER`?Correct Answer
+How many VMs are in the running state after you solved the issue on `Mail-SERVER`?
 
-What is the name of the physical machine that is hosting most of the VMs?Correct Answer
-###  Task 5Conclusion
+What is the name of the physical machine that is hosting most of the VMs?
+### 
 
 In this room, you learned why virtualization is such a critical foundation in modern IT, both for maximizing hardware efficiency and for safely isolating environments.
 ## Key Terminology
@@ -212,8 +211,8 @@ In this room, you learned why virtualization is such a critical foundation in mo
 Let's quickly review some concepts we learned in this room:
 - Virtualization: Enables a single physical computer to act like multiple separate computers.
 - Hypervisor: The “manager” software that makes and runs the virtual computers.
-- Lab Machine (VM): A whole virtual computer inside the real one, with its own system.
-- Container: A small, isolated box for one app that shares the same system as the host.
+- Lab Machine (): A whole virtual computer inside the real one, with its own system.
+- : A small, isolated box for one app that shares the same system as the host.
 - Container Images: A pre-packed recipe/template used to create containers.
 - Network Ports: Special numbered entry points that apps use to talk over the network.
 
@@ -232,6 +231,6 @@ Through hands-on practice, you experienced how virtualization simplifies and acc
 
 With these fundamentals, you are ready to explore the Cloud concept in the Cloud Computing Fundamentals room, which uses virtualization, containerization, and automation to provide scalable, on-demand services!Answer the questions below
 
-I'm ready to Cloud!Correct Answer
+I'm ready to Cloud!
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Data Representation
 
 Learn about how computers represent numbers and colors.
@@ -28,10 +7,12 @@ easy
 
 45 min
 
-120,956Share your achievementHelpSave Room536 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1Introduction
+120,956Room completed: 100%
+### 
 
 Are you curious to explore in-depth how computers represent colors and numbers? You are not only interested in seeing a purple color on the screen, but also interested in inspecting how this “purple” is represented in the computer memory. As a bonus, you will also learn how computers manage to do all their calculations when they can read and write only two states and interpret them as 0 and 1.
+
+![One lamp is on with 1 written on it. The other is off with 0 written on it.](https://cdn-images.tryhackme.com/user-uploads/5f04259cf9bf5b57aed2c476/room-content/5f04259cf9bf5b57aed2c476-1771253376900.png)
 
 Human beings find it most convenient to use the decimal system for everyday tasks, such as counting, measuring, weighing, and paying. If you like jogging, you might track your progress by timing yourself; for instance, you might say you jogged for 23 minutes. When you look at prices, you expect something like 17, 99, 239, 3049, and so on. Without giving it much thought, we use the decimal system, where the digits range from 0 to 9. Computers, on the other hand, are limited to two digits: 0 and 1. If you have ever wondered how computers represent the different values using only two digits, this room will help you get some answers.
 ## Learning Objectives
@@ -46,8 +27,8 @@ After you finish this room, you will have a solid understanding of how computers
 
 Why does this matter for security work? When you inspect a packet capture, a memory dump, or a malware sample, the raw bytes appear in hexadecimal. A file’s type is often identified by its first few bytes; a PNG image, for example, starts with `89 50 4E 47`. Once you can move between binary, hexadecimal, and decimal, those tools stop looking like noise. The next room, Data Encoding, builds directly on this skill.Answer the questions below
 
-It is time to dive into computer colors!Correct Answer
-###  Task 2Representing ColorsTask includes website
+It is time to dive into computer colors!
+### 
 
 ## Our First Eight Colors
 
@@ -61,6 +42,8 @@ Let’s say that each of the three colors can be either on or off, i.e., each ha
 - The blue light can be either on or off
 
 These states give us 2 × 2 × 2 = 8, that’s eight different colors.
+
+![3 circles (red, green, and blue) overlapping.](https://cdn-images.tryhackme.com/user-uploads/5f04259cf9bf5b57aed2c476/room-content/5f04259cf9bf5b57aed2c476-1771253338024.png)
 
 If a computer were limited to 8 colors, it would only need to indicate which color is “switched on” and which is “switched off.” In fact, it can use three digits of 1 and 0 to represent the states of red, green, and blue. For example, 111 would be all 3 lights switched on, while 100 would be only the red switched on. This digit, which can be either 1 or 0, is called a bit.
 
@@ -80,6 +63,8 @@ Hexadecimal representation makes it easy to combine 4 bits into a single charact
 
 Going back to the green color, instead of typing 10100011 11101010 00101010, we can type `A3EA2A`. In fact, that’s how you specify the color in graphics programs. For your convenience, the attached static site helps you convert a hex color into its binary and decimal representations, along with a color preview.
 
+![Color representation in binary, decimal, and hexadecimal systems.](https://cdn-images.tryhackme.com/user-uploads/5f04259cf9bf5b57aed2c476/room-content/5f04259cf9bf5b57aed2c476-1770636173227.png)
+
 To summarise what we have covered so far:
 - In real-life applications, a color is represented in 24 bits, i.e., 3 bytes
 - Each byte can represent 256 different values
@@ -89,14 +74,14 @@ To summarise what we have covered so far:
 
 Click on the View Site button below and use it to answer the following questions.
 
-If you find some colors hard to tell apart, you can still answer from the numbers. The site shows each color’s binary and decimal values as text. Compare the three bytes: a high value means that light is bright, and a low value means it is dim. The 8-color table above then gives you the color name.View SiteAnswer the questions below
+If you find some colors hard to tell apart, you can still answer from the numbers. The site shows each color’s binary and decimal values as text. Compare the three bytes: a high value means that light is bright, and a low value means it is dim. The 8-color table above then gives you the color name.Answer the questions below
 
-Preview the color `#3BC81E`. In one word, what does this color appear to be?Correct Answer
+Preview the color `#3BC81E`. In one word, what does this color appear to be?
 
-What is the binary representation of the color `#EB0037`?Correct Answer
+What is the binary representation of the color `#EB0037`?
 
-What is the decimal representation of the color `#D4D8DF`?Correct Answer
-###  Task 3Numbers: From Decimal to HexadecimalTask includes website
+What is the decimal representation of the color `#D4D8DF`?
+### 
 
 Human beings have ten fingers, and this is the most plausible explanation for why we use the decimal (base-10) system in our everyday lives. Computers, on the other hand, have two fingers states that they understand:
 - Low and High in voltage range (example: transistor-transistor logic)
@@ -146,6 +131,8 @@ There is a faster way to do this by hand. Write the place values above the bits,
 
 Having come this far, it is time to revisit the hexadecimal system.
 
+![Binary system represents two states, such as ON and OFF](https://cdn-images.tryhackme.com/user-uploads/5f04259cf9bf5b57aed2c476/room-content/5f04259cf9bf5b57aed2c476-1771253612967.png)
+
 ## Hexadecimal Numbers
 
 In Task 2, we grouped every 4 bits into a single hexadecimal digit. As we’ve seen earlier, a hexadecimal digit ranges between `0` and `F`. By taking a closer look at the table below, you will notice that a hexadecimal digit ranges between 0 and 15 in the decimal system. To replace 10, 11, 12, 13, 14, and 15 each with a single letter/digit, A, B, C, D, E, and F are chosen. The table below is something you would encounter in any tutorial or chapter on the hexadecimal system.Decimal NumberHexadecimal DigitBinary Representation0`0``0000`1`1``0001`2`2``0010`3`3``0011`4`4``0100`5`5``0101`6`6``0110`7`7``0111`8`8``1000`9`9``1001`10`A``1010`11`B``1011`12`C``1100`13`D``1101`14`E``1110`15`F``1111`
@@ -176,14 +163,14 @@ Before you open the site, try three conversions on paper. Then check your work a
 
 You should get 11, `0101 1010`, and 126.
 
-Click on the View Site button below and use it to answer the following questions.View SiteAnswer the questions below
+Click on the View Site button below and use it to answer the following questions.Answer the questions below
 
-What is the hexadecimal `FF` in binary?Correct Answer
+What is the hexadecimal `FF` in binary?
 
-What is the hexadecimal `AB` in decimal?Correct Answer
+What is the hexadecimal `AB` in decimal?
 
-Convert the hexadecimal `FFFFFF` to decimal, treating it as one number rather than three separate bytes. Round the result to the nearest million. How many millions is that?Correct Answer
-###  Task 4Conclusion
+Convert the hexadecimal `FFFFFF` to decimal, treating it as one number rather than three separate bytes. Round the result to the nearest million. How many millions is that?
+### 
 
 In this room, we covered several topics related to how numeric values are represented and stored in computer memory. We covered the following systems:
 - Decimal (Base-10) system: This is the system we use in our everyday life.
@@ -198,6 +185,6 @@ Moreover, we learned how a color can be represented. We covered:
 
 In the Data Encoding room, we will explore how the alphabets of the various languages are saved. In addition to letters, we will see how emojis are saved as bits.Answer the questions below
 
-It is time to join the Data Encoding room and dive deeper into bits.Correct Answer
+It is time to join the Data Encoding room and dive deeper into bits.
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

@@ -1,25 +1,7 @@
 Skip to main content
-- 
 
-Dashboard
-- 
+![image](https://cdn-images.tryhackme.com/user-uploads/62c435d1f4d84a005f5df811/room-content/f54f3b9acec93f9cdbf2f1811dff1e70.png)
 
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # DNS in Detail
 
 Learn how DNS works and how it helps you access internet services.
@@ -28,22 +10,28 @@ easy
 
 45 min
 
-800,830Share your achievementHelpSave Room11498 RecommendConnectivityOptionsRoom completed: 100%Video DNS in Detail •Jul 11, 2021Source: YouTube
-###  Task 1What is DNS?
+800,830
 
-### What is DNS?
+![User profile photo.](https://secure.gravatar.com/avatar/aa3398b4b997b4d7974d5e7f2d507d6a.jpg?s=200&d=robohash&r=x)
+
+Room completed: 100%DNS in Detail •Jul 11, 2021Source: YouTube
+### 
+
+### What is ?
 
 DNS (Domain Name System) provides a simple way for us to communicate with devices on the internet without remembering complex numbers. Much like every house has a unique address for sending mail directly to it, every computer on the internet has its own unique address to communicate with it called an IP address. An IP address looks like the following 104.26.10.229, 4 sets of digits ranging from 0 - 255 separated by a period. When you want to visit a website, it's not exactly convenient to remember this complicated set of numbers, and that's where DNS can help. So instead of remembering 104.26.10.229, you can remember tryhackme.com instead.
 
 Answer the questions belowWhat does DNS stand for?
-Correct Answer
-###  Task 2Domain Hierarchy
+
+### 
 
 ### Domain Hierarchy
 
+![A diagram of the domain hierarchy, with the root domain at the top, branching into several top-level domains, which in turn brnach into second level domains](https://cdn-images.tryhackme.com/user-uploads/5c549500924ec576f953d9fc/room-content/a168c8511887fff98a6944619c4b5259.png)
+
 TLD (Top-Level Domain)
 
-A TLD is the most righthand part of a domain name. So, for example, the tryhackme.com TLD is .com. There are two types of TLD, gTLD (Generic Top Level) and ccTLD (Country Code Top Level Domain). Historically a gTLD was meant to tell the user the domain name's purpose; for example, a .com would be for commercial purposes, .org for an organisation, .edu for education and .gov for government. And a ccTLD was used for geographical purposes, for example, .ca for sites based in Canada, .co.uk for sites based in the United Kingdom and so on. Due to such demand, there is an influx of new gTLDs ranging from .online , .club , .website , .biz and so many more. For a full list of over 2000 TLDs click here.
+A TLD is the most righthand part of a domain name. So, for example, the tryhackme.com TLD is .com. There are two types of TLD, gTLD (Generic Top Level) and ccTLD (Country Code Top Level Domain). Historically a gTLD was meant to tell the user the domain name's purpose; for example, a .com would be for commercial purposes, .org for an organisation, .edu for education and .gov for government. And a ccTLD was used for geographical purposes, for example, . for sites based in Canada, .co.uk for sites based in the United Kingdom and so on. Due to such demand, there is an influx of new gTLDs ranging from .online , .club , .website , .biz and so many more. For a full list of over 2000 TLDs click here.
 
 Second-Level Domain
 
@@ -54,19 +42,16 @@ Subdomain
 A subdomain sits on the left-hand side of the Second-Level Domain using a period to separate it; for example, in the name admin.tryhackme.com the admin part is the subdomain. A subdomain name has the same creation restrictions as a Second-Level Domain, being limited to 63 characters and can only use a-z 0-9 and hyphens (cannot start or end with hyphens or have consecutive hyphens). You can use multiple subdomains split with periods to create longer names, such as jupiter.servers.tryhackme.com. But the length must be kept to 253 characters or less. There is no limit to the number of subdomains you can create for your domain name.
 
 Answer the questions belowWhat is the maximum length of a subdomain?
-Correct Answer
 
 Which of the following characters cannot be used in a subdomain ( 3 b _ - )?
-Correct Answer
 
 What is the maximum length of a domain name?
-Correct Answer
 
 What type of TLD is .co.uk?
-Correct Answer
-###  Task 3Record Types
 
-### DNS Record Types
+### 
+
+###  Record Types
 
 DNS isn't just for websites though, and multiple types of DNS record exist. We'll go over some of the most common ones that you're likely to come across.
 
@@ -95,13 +80,14 @@ TXT records are free text fields where any text-based data can be stored. TXT re
 - `@ TXT "MS=ms12345678"`
 
 As you can see, as the name implies, TXT records are strings of text.Answer the questions belowWhat type of record would be used to advise where to send email?
-Correct Answer
 
 What type of record handles IPv6 addresses?
-Correct Answer
-###  Task 4Making A Request
 
-### What happens when you make a DNS request
+### 
+
+### What happens when you make a  request
+
+![a diagram visualizing the flow described in the text](https://cdn-images.tryhackme.com/user-uploads/5f04259cf9bf5b57aed2c476/room-content/5f04259cf9bf5b57aed2c476-1724075620083.png)
 
 - 
 
@@ -117,26 +103,22 @@ The root servers act as the DNS backbone of the internet; their job is to redire
 The TLD server holds records for where to find the authoritative server to answer the DNS request. The authoritative server is often also known as the nameserver for the domain. For example, the name server for tryhackme.com is kip.ns.cloudflare.com and uma.ns.cloudflare.com. You'll often find multiple nameservers for a domain name to act as a backup in case one goes down.
 - 
 
-An authoritative DNS server is the server that is responsible for storing the DNS records for a particular domain name and where any updates to your domain name DNS records would be made. Depending on the record type, the DNS record is then sent back to the Recursive DNS Server, where a local copy will be cached for future requests and then relayed back to the original client that made the request. DNS records all come with a TTL (Time To Live) value. This value is a number represented in seconds that the response should be saved for locally until you have to look it up again. Caching saves on having to make a DNS request every time you communicate with a server.Answer the questions belowWhat field specifies how long a DNS record should be cached for?
-Correct Answer
+An authoritative DNS server is the server that is responsible for storing the DNS records for a particular domain name and where any updates to your domain name DNS records would be made. Depending on the record type, the DNS record is then sent back to the Recursive DNS Server, where a local copy will be cached for future requests and then relayed back to the original client that made the request. DNS records all come with a  (Time To Live) value. This value is a number represented in seconds that the response should be saved for locally until you have to look it up again. Caching saves on having to make a DNS request every time you communicate with a server.Answer the questions belowWhat field specifies how long a DNS record should be cached for?
 
 What type of DNS Server is usually provided by your ISP?
-Correct Answer
 
 What type of server holds all the records for a domain?
-Correct Answer
-###  Task 5PracticalTask includes website
-View Site
 
-Using the website on the right, we can build requests to make DNS queries and view the results. The website will also show you the command you'd need to run on your own computer if you wished to make the requests yourself.Answer the questions below
+### 
+
+Using the website on the right, we can build requests to make  queries and view the results. The website will also show you the command you'd need to run on your own computer if you wished to make the requests yourself.Answer the questions below
 
 What is the CNAME of shop.website.thm?
-Correct Answer
 
 What is the value of the TXT record of website.thm?
-Correct AnswerWhat is the numerical priority value for the MX record?Correct Answer
+What is the numerical priority value for the MX record?
 
 What is the IP address for the A record of www.website.thm?
-Correct Answer
+
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

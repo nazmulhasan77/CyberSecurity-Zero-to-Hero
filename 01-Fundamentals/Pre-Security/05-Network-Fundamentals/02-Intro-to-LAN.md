@@ -1,25 +1,7 @@
 Skip to main content
-- 
 
-Dashboard
-- 
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/fb870f148ec59025ce152964b8260af3.png)
 
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Intro to LAN
 
 Learn about some of the technologies and designs that power private networks
@@ -28,9 +10,9 @@ info
 
 15 min
 
-676,452Share your achievementHelpSave Room8201 RecommendConnectivityOptionsRoom completed: 100%Video Introduction to LAN •Jul 11, 2021Source: YouTube
-###  Task 1Introducing LAN TopologiesTask includes website
-View Site
+676,452Room completed: 100%Introduction to LAN •Jul 11, 2021Source: YouTube
+### 
+
 ## Local Area Network (LAN) Topologies
 
 Over the years, there has been experimentation and implementation of various network designs. In reference to networking, when we refer to the term "topology", we are actually referring to the design or look of the network at hand. Let's discuss the advantages and disadvantages of these topologies below.
@@ -54,6 +36,8 @@ However, with this said, bus topologies are one of the easier and more cost-effi
 
 Lastly, another disadvantage of the bus topology is that there is little redundancy in place in case of failures. This disadvantage is because there is a single point of failure along the backbone cable. If this cable were to break, devices can no longer receive or transmit data along the bus.
 
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/27e9ff166d2d4ad5436e27c8c9b62e6d.png)
+
 ### Ring Topology
 
 The ring topology (also known as token topology) boasts some similarities. Devices such as computers are connected directly to each other to form a loop, meaning that there is little cabling required and less dependence on dedicated hardware such as within a star topology.
@@ -64,11 +48,15 @@ Because there is only one direction for data to travel across this topology, it 
 
 Lastly, ring topologies are less prone to bottlenecks, such as within a bus topology, as large amounts of traffic are not travelling across the network at any one time. The design of this topology does, however, mean that a fault such as cut cable, or broken device will result in the entire networking breaking.
 
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/4cea7a4b48eacbd4db0b0d5e32068596.png)
+
 ## What is a Switch?
 
 Switches are dedicated devices within a network that are designed to aggregate multiple other devices such as computers, printers, or any other networking-capable device using ethernet. These various devices plug into a switch's port. Switches are usually found in larger networks such as businesses, schools, or similar-sized networks, where there are many devices to connect to the network. Switches can connect a large number of devices by having ports of 4, 8, 16, 24, 32, and 64 for devices to plug into.
 
 Switches are much more efficient than their lesser counterpart (hubs/repeaters). Switches keep track of what device is connected to which port. This way, when they receive a packet, instead of repeating that packet to every port like a hub would do, it just sends it to the intended target, thus reducing network traffic.
+
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/2504bf9d718556c764c28843f43febe0.png)
 
 Both Switches and Routers can be connected to one another. The ability to do this increases the redundancy (the reliability) of a network by adding multiple paths for data to take. If one path goes down, another can be used. Whilst this may reduce the overall performance of a network because packets have to take longer to travel, there is no downtime -- a small price to pay considering the alternative.
 ## What is a Router?
@@ -79,24 +67,24 @@ Routing is the label given to the process of data travelling across networks. Ro
 
 Routing is useful when devices are connected by many paths, such as in the example diagram below.
 
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/e83d39192c6a3e8168f842d9a680a7c3.png)
+
 ## Practical
 
 Attached to this task is an interactive practical featuring the discussed LAN topologies. Learn about the various ways in which they are vulnerable to breaking. Break the LAN topologies to retrieve the flag.Answer the questions below
 
-What does LAN stand for?Correct Answer
+What does LAN stand for?
 
 What is the verb given to the job that Routers perform?
-Correct Answer
 
 What device is used to centrally connect multiple devices on the local network and transmit data to the correct location?
-Correct Answer
 
-What topology is cost-efficient to set up?Correct Answer
+What topology is cost-efficient to set up?
 
-What topology is expensive to set up and maintain?Correct Answer
+What topology is expensive to set up and maintain?
 
-Complete the interactive lab attached to this task. What is the flag given at the end?Correct Answer
-###  Task 2A Primer on Subnetting
+Complete the interactive lab attached to this task. What is the flag given at the end?
+### 
 
 As we've previously discussed throughout the module so far, Networks can be found in all shapes and sizes - ranging from small to large. Subnetting is the term given to splitting up a network into smaller, miniature networks within itself. Think of it as slicing up a cake for your friends. There's only a certain amount of cake to go around, but everybody wants a piece. Subnetting is you deciding who gets what slice & reserving such a slice of this metaphorical cake.
 
@@ -105,9 +93,13 @@ Take a business, for example; You will have different departments such as:
 - Finance
 - Human Resources
 
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/dfdda87fb215cd723555bde32345e05e.png)
+
 Whilst you know where to send information in real life to the correct department, networks need to know as well. Network administrators use subnetting to categorise and assign specific parts of a network to reflect this.
 
 Subnetting is achieved by splitting up the number of hosts that can fit within the network, represented by a number called a subnet mask. Let's refer back to our diagram from the first room in this module:
+
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/3e3b2a9eeaf249ce0a7f4dbb46f0bd14.png)
 
 As we can recall, an IP address is made up of four sections called octets. The same goes for a subnet mask which is also represented as a number of four bytes (32 bits), ranging from 0 to 255 (0-255).
 
@@ -142,21 +134,20 @@ We'll come on to explore exactly how subnetting provides these benefits at a lat
 - One for employees, cash registers, and other devices for the facility
 - One for the general public to use as a hotspot
 
-Subnetting allows you to separate these two use cases from each other whilst having the benefits of a connection to larger networks such as the Internet.Answer the questions belowWhat is the technical term for dividing a network up into smaller pieces?Correct Answer
+Subnetting allows you to separate these two use cases from each other whilst having the benefits of a connection to larger networks such as the Internet.Answer the questions belowWhat is the technical term for dividing a network up into smaller pieces?
 
-How many bits are in a subnet mask?Correct Answer
+How many bits are in a subnet mask?
 
-What is the range of a section (octet) of a subnet mask?Correct Answer
+What is the range of a section (octet) of a subnet mask?
 
-What address is used to identify the start of a network?Correct Answer
+What address is used to identify the start of a network?
 
 What address is used to identify devices within a network?
-Correct Answer
 
-What is the name used to identify the device responsible for sending data to another network?Correct Answer
-###  Task 3ARP
+What is the name used to identify the device responsible for sending data to another network?
+### 
 
-Recalling from our previous tasks that devices can have two identifiers: A MAC address and an IP address, the Address Resolution Protocol or ARPfor short, is the technology that is responsible for allowing devices to identify themselves on a network.
+Recalling from our previous tasks that devices can have two identifiers: A MAC address and an IP address, the Address Resolution Protocol or for short, is the technology that is responsible for allowing devices to identify themselves on a network.
 
 Simply, ARP allows a device to associate its MAC address with an IP address on the network. Each device on a network will keep a log of the MAC addresses associated with other devices.
 
@@ -174,25 +165,29 @@ When an ARP request is sent, a message is broadcasted on the network to other de
 
  This process is illustrated in the diagram below:
 
-Answer the questions belowWhat does ARP stand for?Correct Answer
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/2107060a6e1df30659654335b878e91a.png)
 
-What category of ARP Packet asks a device whether or not it has a specific IP address?Correct Answer
+Answer the questions belowWhat does ARP stand for?
 
-What address is used as a physical identifier for a device on a network?Correct Answer
+What category of ARP Packet asks a device whether or not it has a specific IP address?
+
+What address is used as a physical identifier for a device on a network?
 
 What address is used as a logical identifier for a device on a network?
-Correct Answer
-###  Task 4DHCP
 
-IP addresses can be assigned either manually, by entering them physically into a device, or automatically and most commonly by using a DHCP (Dynamic Host Configuration Protocol) server. When a device connects to a network, if it has not already been manually assigned an IP address, it sends out a request (DHCP Discover) to see if any DHCP servers are on the network. The DHCP server then replies back with an IP address the device could use (DHCP Offer). The device then sends a reply confirming it wants the offered IP Address (DHCP Request), and then lastly, the DHCP server sends a reply acknowledging this has been completed, and the device can start using the IP Address (DHCP ACK).
+### 
 
-Answer the questions belowWhat type of DHCP packet is used by a device to retrieve an IP address?Correct AnswerWhat type of DHCP packet does a device send once it has beenoffered an IP address by the DHCP server?Correct Answer
+IP addresses can be assigned either manually, by entering them physically into a device, or automatically and most commonly by using a  (Dynamic Host Configuration Protocol) server. When a device connects to a network, if it has not already been manually assigned an IP address, it sends out a request (DHCP Discover) to see if any DHCP servers are on the network. The DHCP server then replies back with an IP address the device could use (DHCP Offer). The device then sends a reply confirming it wants the offered IP Address (DHCP Request), and then lastly, the DHCP server sends a reply acknowledging this has been completed, and the device can start using the IP Address (DHCP ACK).
 
-Finally, what is the last DHCP packet that is sent to a device from a DHCP server?Correct Answer
-###  Task 5Continue Your Learning: OSI Model
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/0514189b8424bb6493f7b427b40425e2.png)
+
+Answer the questions belowWhat type of DHCP packet is used by a device to retrieve an IP address?What type of DHCP packet does a device send once it has beenoffered an IP address by the DHCP server?
+
+Finally, what is the last DHCP packet that is sent to a device from a DHCP server?
+### 
 
 Continue your learning by joining the "OSI Model" room.Answer the questions below
 
-Join the "OSI Model" room.Correct Answer
+Join the "OSI Model" room.
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

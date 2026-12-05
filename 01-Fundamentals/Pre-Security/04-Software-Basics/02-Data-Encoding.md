@@ -1,25 +1,4 @@
 Skip to main content
-- 
-
-Dashboard
-- 
-
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Data Encoding
 
 Learn how computer encodes characters, from ASCII to Unicode's UTF.
@@ -28,12 +7,14 @@ easy
 
 45 min
 
-113,797Share your achievementStart AttackBoxHelpSave Room494 RecommendConnectivityOptionsRoom completed: 100%
-###  Task 1Introduction
+113,797Room completed: 100%
+### 
 
 In the previous room, you learned how numbers are represented in the computer as binary digits (bits) and how these bits can be grouped into hexadecimal digits; we also explored how to express colors using numbers. Now, if everything is stored as numbers, how do we convert them to letters, punctuation, and emojis?
 
 In this room, you will learn that characters are just numbers with agreed meanings. That agreement is called an encoding. Have you ever opened a document, visited a web page, or downloaded movie subtitle files only to see the file appear as weird gibberish? One reason for that is that the user who saved the file and the user who opened it are using different encodings.
+
+![Example of using wrong encoding to view a text document](https://cdn-images.tryhackme.com/user-uploads/5f04259cf9bf5b57aed2c476/room-content/5f04259cf9bf5b57aed2c476-1770737344628.png)
 
 Representation is the idea that data lives as bits and numbers in memory. At the same time, encoding is the specific, agreed-upon mapping between numbers and meanings, such as which number corresponds to the character “A”. In text, each character, like `q`, `5`, or `!`, is assigned a numeric code, so a string becomes a sequence of numbers that the computer stores and moves around just like any other data.
 
@@ -50,8 +31,8 @@ Upon completion of this room, you will learn about:
 
 To make the best of this room, it is essential to have finished the Data Representation room.Answer the questions below
 
-It is time to dive into encoding.Correct Answer
-###  Task 2ASCIITask includes website
+It is time to dive into encoding.
+### 
 
 We already learned that digital computers only understand zeroes and ones. Starting from `0` and `1`, how can we save and display text? For example, how can we save the text “TryHackMe” in a file? What will such a file contain?
 
@@ -87,14 +68,14 @@ ASCII provided a way to encode the English alphabet; however, we need an encodin
 
 In other words, if your document is saved using ISO-8859-1 and later read and displayed as if it were saved using ISO-8859-2, non-English letters are likely to be displayed differently.
 
-Click on the View Site button below and use it to answer the following questions.View SiteAnswer the questions below
+Click on the View Site button below and use it to answer the following questions.Answer the questions below
 
-What is the ASCII code in decimal for the character `@`?Correct Answer
+What is the ASCII code in decimal for the character `@`?
 
-What is the character that has the ASCII code of 35 in decimal?Correct Answer
+What is the character that has the ASCII code of 35 in decimal?
 
-What is the abbreviated name of the control character with the ASCII code of 7 in decimal?Correct Answer
-###  Task 3UnicodeTask includes website
+What is the abbreviated name of the control character with the ASCII code of 7 in decimal?
+### 
 
 We learned that ASCII is a 7-bit standard that defines 128 characters covering English letters, digits, and basic punctuation. We also noticed how ASCII, with its seven bits, didn’t have room for characters such as `ñ`, `€`, `あ`, or `ب`. Using eight bits, extended ASCII tried patching this with regional variants (ISO-8859-1, ISO-8859-2, Windows-1252, among many others), but this caused chaos! For example, if the sender writes and saves `Ø` using ISO 8859-1 (Latin 1) encoding and the recipient opens and reads the document using ISO 8859-2 (Latin 2) encoding, they will see `Ř`. Hence, it is clear how opening a document requires us to use the same encoding used when saving it; otherwise, various characters will not be displayed correctly, or even more confusingly, they might be incorrectly replaced.
 
@@ -131,19 +112,19 @@ We have created a static site to help you look up characters and explore new one
 
 Working with characters you cannot type. Most keyboards cannot type emoji or Japanese letters, so the questions below rely on copy and paste. For the first two questions, copy the character from the question with `Ctrl+C` (`Cmd+C` on a Mac). Then paste it into the site. For the last two questions, enter the code into the site and copy the character it shows. Then paste that character into the answer box. If copying does not work on your device, your system's character picker can insert many of these characters: press `Win+.` on Windows or `Ctrl+Cmd+Space` on a Mac.
 
-Click on the View Site button below and use it to answer the following questions.View SiteAnswer the questions below
+Click on the View Site button below and use it to answer the following questions.Answer the questions below
 
-What is the UTF-32 encoding of 😌?Correct Answer
+What is the UTF-32 encoding of 😌?
 
-What is the UTF-16 encoding of シ? Note that ツ and シ are two different characters.Correct Answer
+What is the UTF-16 encoding of シ? Note that ツ and シ are two different characters.
 
-What is the character that has the following UTF-16 encoding `U+2615`? Look it up in the site and paste the character itself; the answer is a single symbol.Correct Answer
+What is the character that has the following UTF-16 encoding `U+2615`? Look it up in the site and paste the character itself; the answer is a single symbol.
 
-What is the character that has the following UTF-16 encoding `U+2658`? Look it up in the site and paste the character itself; the answer is a single symbol.Correct Answer
-###  Task 4Conclusion
+What is the character that has the following UTF-16 encoding `U+2658`? Look it up in the site and paste the character itself; the answer is a single symbol.
+### 
 
 In this room, we learned about ASCII and its limitations, and about Unicode and three encoding standards: UTF-8, UTF-16, and UTF-32. We explored how Unicode enables us to cover not only the world’s languages but also symbols such as chess pieces and emojis.Answer the questions below
 
-If you are curious to see how computers manipulate data, join the Python: Simple Demo room.Correct Answer
+If you are curious to see how computers manipulate data, join the Python: Simple Demo room.
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910

@@ -1,25 +1,7 @@
 Skip to main content
-- 
 
-Dashboard
-- 
+![image](https://cdn-images.tryhackme.com/user-uploads/61add44b3c6be8004802cc37/room-content/b12a04bf3cd3605ae0d80150cb3efa06.svg)
 
-Learn
-- 
-
-Practice
-- 
-
-Compete
-- 
-
-AoC77
-
-224
-- 
-- 
-- 
-- 
 # Packets & Frames
 Premium room
 
@@ -29,8 +11,12 @@ info
 
 30 min
 
-407,337+2 more room creatorsShare your achievementHelpSave Room5575 RecommendConnectivityOptionsRoom completed: 100%Video Packets and Frames •Jul 11, 2021Source: YouTube
-###  Task 1What are Packets and Frames
+407,337
+
+![User profile photo.](https://secure.gravatar.com/avatar/f8f46e5f099377c2490759ed36c06277.jpg?s=200&d=robohash&r=x)
+
+Room completed: 100%Packets and Frames •Jul 11, 2021Source: YouTube
+### 
 
 Packets and frames are small pieces of data that, when forming together, make a larger piece of information or message. However, they are two different things in the OSI model. 
 
@@ -48,12 +34,12 @@ Packets have different structures that are dependant upon the type of packet tha
 
 Let's continue with our example of the Internet Protocol. A packet using this protocol will have a set of headers that contain additional pieces of information to the data that is being sent across a network.
 
-Some notable headers include:HeaderDescriptionTime to LiveThis field sets an expiry timer for the packet to not clog up your network if it never manages to reach a host or escape!ChecksumThis field provides integrity checking for protocols such as TCP/IP. If any data is changed, this value will be different from what was expected and therefore corrupt.Source AddressThe IP address of the device that the packet is being sent from so that data knows where to return to.Destination AddressThe device's IP address the packet is being sent to so that data knows where to travel next.Answer the questions belowWhat is the name for a piece of data when it does have IP addressing information?Correct Answer
+Some notable headers include:HeaderDescriptionTime to LiveThis field sets an expiry timer for the packet to not clog up your network if it never manages to reach a host or escape!ChecksumThis field provides  checking for protocols such as /IP. If any data is changed, this value will be different from what was expected and therefore corrupt.Source AddressThe IP address of the device that the packet is being sent from so that data knows where to return to.Destination AddressThe device's IP address the packet is being sent to so that data knows where to travel next.Answer the questions belowWhat is the name for a piece of data when it does have IP addressing information?
 
-What is the name for a piece of data when it does not have IP addressing information?Correct Answer
-###  Task 2TCP/IP (The Three-Way Handshake)
+What is the name for a piece of data when it does not have IP addressing information?
+### 
 
-TCP(or Transmission Control Protocol for short) is another one of these rules used in networking.
+(or Transmission Control Protocol for short) is another one of these rules used in networking.
 
 This protocol is very similar to the OSI model that we have previously discussed in room three of this module so far. The TCP/IP protocol consists of four layers and is arguably just a summarised version of the OSI model. These layers are:
 - Application
@@ -67,7 +53,7 @@ One defining feature of TCP is that it is connection-based, which means that TCP
 
 Because of this, TCP guarantees that any data sent will be received on the other end. This process is named the Three-way handshake, which is something we'll come on to discuss shortly. A table comparing the advantages and disadvantages of TCP is located below:
 
-Advantages of TCPDisadvantages of TCPGuarantees the integrity of data.Requires a reliable connection between the two devices. If one small chunk of data is not received, then the entire chunk of data cannot be used and must be re-sent.Capable of synchronising two devices to prevent each other from being flooded with data in the wrong order.A slow connection can bottleneck another device as the connection will be reserved on the other device the whole time.Performs a lot more processes for reliabilityTCP is significantly slower than UDP because more work (computing) has to be done by the devices using this protocol.
+Advantages of TCPDisadvantages of TCPGuarantees the  of data.Requires a reliable connection between the two devices. If one small chunk of data is not received, then the entire chunk of data cannot be used and must be re-sent.Capable of synchronising two devices to prevent each other from being flooded with data in the wrong order.A slow connection can bottleneck another device as the connection will be reserved on the other device the whole time.Performs a lot more processes for reliabilityTCP is significantly slower than  because more work (computing) has to be done by the devices using this protocol.
 
 TCP packets contain various sections of information known as headers that are added from encapsulation. Let's explain some of the crucial headers in the table below:
 
@@ -78,6 +64,8 @@ Next, we'll come on to discuss the Three-way handshake - the term given for the 
 StepMessageDescription1SYNA SYN message is the initial packet sent by a client during the handshake. This packet is used to initiate a connection and synchronise the two devices together (we'll explain this further later on).2SYN/ACKThis packet is sent by the receiving device (server) to acknowledge the synchronisation attempt from the client.3ACKThe acknowledgement packet can be used by either the client or server to acknowledge that a series of messages/packets have been successfully received.4DATAOnce a connection has been established, data (such as bytes of a file) is sent via the "DATA" message.5FINThis packet is used to cleanly (properly) close the connection after it has been complete.#RSTThis packet abruptly ends all communication. This is the last resort and indicates there was some problem during the process. For example, if the service or application is not working correctly, or the system has faults such as low resources. 
 
 The diagram below shows a normal Three-way handshake process between Alice and Bob. In real life, this would be between two devices.
+
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/67dc0504ffa42cac0579cfeb64227ccb.svg)
 
 Any sent data is given a random number sequence and is reconstructed using this number sequence and incrementing by 1. Both computers must agree on the same number sequence for data to be sent in the correct order. This order is agreed upon during three steps:
 - SYN - Client: Here's my Initial Sequence Number(ISN) to SYNchronise with (0)
@@ -102,45 +90,47 @@ To initiate the closure of a TCP connection, the device will send a "FIN" packet
 
 Let's show this process using Alice and Bob as we have previously.
 
-In the illustration, we can see that Alice has sent Bob a "FIN" packet. Because Bob received this, he will let Alice know that he received it and that he also wants to close the connection (using FIN). Alice has heard Bob loud and clear and will let Bob know that she acknowledges this.Answer the questions belowWhat is the header in a TCP packet that ensures the integrity of data?Correct Answer
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/d29463eda80fa9e4cbe78b16aa5d9f87.svg)
 
-Provide the order of a normal Three-way handshake (with each step separated by a comma)Correct Answer
-###  Task 3Practical - HandshakeTask includes website
-View Site
+In the illustration, we can see that Alice has sent Bob a "FIN" packet. Because Bob received this, he will let Alice know that he received it and that he also wants to close the connection (using FIN). Alice has heard Bob loud and clear and will let Bob know that she acknowledges this.Answer the questions belowWhat is the header in a TCP packet that ensures the integrity of data?
 
-Help Alice and Bob communicate by re-assembling the TCP handshake in the correct order in the static lab attached to this task!
+Provide the order of a normal Three-way handshake (with each step separated by a comma)
+### 
 
-Enter the value of the flag given at the end of the conversation into the question below.Answer the questions belowWhat is the value of the flag given at the end of the conversation?Correct Answer
-###  Task 4UDP/IP
+Help Alice and Bob communicate by re-assembling the  handshake in the correct order in the static lab attached to this task!
 
-The User Datagram Protocol (UDP) is another protocol that is used to communicate data between devices.
+Enter the value of the flag given at the end of the conversation into the question below.Answer the questions belowWhat is the value of the flag given at the end of the conversation?
+### 
 
-Unlike its brother TCP, UDP is a stateless protocol that doesn't require a constant connection between the two devices for data to be sent. For example, the Three-way handshake does not occur, nor is there any synchronisation between the two devices.
+The User Datagram Protocol () is another protocol that is used to communicate data between devices.
+
+Unlike its brother , UDP is a stateless protocol that doesn't require a constant connection between the two devices for data to be sent. For example, the Three-way handshake does not occur, nor is there any synchronisation between the two devices.
 
 Recall some of the comparisons made about these two protocols in Room 3: "OSI Model". Namely, UDP is used in situations where applications can tolerate data being lost (such as video streaming or voice chat) or in scenarios where an unstable connection is not the end-all. A table comparing the advantages and disadvantages of UDP is located below:
 
 Advantages of UDPDisadvantages of UDPUDP is much faster than TCP.UDP doesn't care if the data is received or not.UDP leaves the application (user software) to decide if there is any control over how quickly packets are sent.It is quite flexible to software developers in this sense.UDP does not reserve a continuous connection on a device as TCP does.This means that unstable connections result in a terrible experience for the user.
 
-As mentioned, no process takes place in setting up a connection between two devices. Meaning that there is no regard for whether or not data is received, and there are no safeguards such as those offered by TCP, such as data integrity.
+As mentioned, no process takes place in setting up a connection between two devices. Meaning that there is no regard for whether or not data is received, and there are no safeguards such as those offered by TCP, such as data .
 
 UDP packets are much simpler than TCP packets and have fewer headers. However, both protocols share some standard headers, which are what is annotated in the table below:
 
-HeaderDescriptionTime to Live (TTL)This field sets an expiry timer for the packet, so it doesn't clog up your network if it never manages to reach a host or escape!Source AddressThe IP address of the device that the packet is being sent from, so that data knows where to return to.Destination AddressThe device's IP address the packet is being sent to so that data knows where to travel next.Source PortThis value is the port that is opened by the sender to send the UDP packet from. This value is randomly chosen (out of the ports from 0-65535 that aren't already in use at the time).Destination PortThis value is the port number that an application or service is running on the remote host (the one receiving the data); for example, a webserver running on port 80. Unlike the source port, this value is not chosen at random.DataThis header is where data, i.e. bytes of a file that is being transmitted, is stored.
+HeaderDescriptionTime to Live ()This field sets an expiry timer for the packet, so it doesn't clog up your network if it never manages to reach a host or escape!Source AddressThe IP address of the device that the packet is being sent from, so that data knows where to return to.Destination AddressThe device's IP address the packet is being sent to so that data knows where to travel next.Source PortThis value is the port that is opened by the sender to send the UDP packet from. This value is randomly chosen (out of the ports from 0-65535 that aren't already in use at the time).Destination PortThis value is the port number that an application or service is running on the remote host (the one receiving the data); for example, a webserver running on port 80. Unlike the source port, this value is not chosen at random.DataThis header is where data, i.e. bytes of a file that is being transmitted, is stored.
 
 Next, we'll come on to discuss how the process of a connection via UDP differs from that of something such as TCP. We should recall that UDP is stateless. No acknowledgement is sent during a connection.
 
 The diagram below shows a normal UDP connection between Alice and Bob. In real life, this would be between two devices.
 
-Answer the questions belowWhat does the term "UDP" stand for?Correct Answer
+![image](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/53d459ccda57e5fdea0dafe7e64ffe7c.svg)
 
-What type of connection is "UDP"?Correct Answer
+Answer the questions belowWhat does the term "UDP" stand for?
 
-What protocol would you use to transfer a file?Correct Answer
+What type of connection is "UDP"?
+
+What protocol would you use to transfer a file?
 
 What protocol would you use to have a video call?
-Correct Answer
-###  Task 5Ports 101 (Practical)Task includes website
-View Site
+
+### 
 
 Perhaps aptly titled by their name, ports are an essential point in which data can be exchanged. Think of a harbour and port. Ships wishing to dock at the harbour will have to go to a port compatible with the dimensions and the facilities located on the ship. When the ship lines up, it will connect to a port at the harbour. Take, for instance, that a cruise liner cannot dock at a port made for a fishing vessel and vice versa.
 
@@ -150,7 +140,7 @@ Because ports can range from anywhere between 0-65535, there quickly runs the ri
 
 This means that all web browsers now share one common rule: data is sent over port 80. How the browsers look, feel and easy to use is up to the designer or the user's decision.
 
-While the standard rule for web data is port 80, a few other protocols have been allocated a standard rule. Any port that is within 0 and 1024 (1,024) is known as a common port. Let's explore some of these other protocols below:ProtocolPort NumberDescriptionFile Transfer Protocol (FTP)21This protocol is used by a file-sharing application built on a client-server model, meaning you can download files from a central location.Secure Shell (SSH)22This protocol is used to securely login to systems via a text-based interface for management.HyperText Transfer Protocol (HTTP)80This protocol powers the World Wide Web (WWW)! Your browser uses this to download text, images and videos of web pages.HyperText Transfer Protocol Secure (HTTPS)443This protocol does the exact same as above; however, securely using encryption.Server Message Block (SMB)445This protocol is similar to the File Transfer Protocol (FTP); however, as well as files, SMBallows you to share devices like printers.Remote Desktop Protocol (RDP)3389This protocol is a secure means of logging in to a system using a visual desktop interface (as opposed to the text-based limitations of the SSH protocol).
+While the standard rule for web data is port 80, a few other protocols have been allocated a standard rule. Any port that is within 0 and 1024 (1,024) is known as a common port. Let's explore some of these other protocols below:ProtocolPort NumberDescriptionFile Transfer Protocol ()21This protocol is used by a file-sharing application built on a client-server model, meaning you can download files from a central location.Secure Shell ()22This protocol is used to securely login to systems via a text-based interface for management.HyperT Transfer Protocol ()80This protocol powers the World Wide Web (WWW)! Your browser uses this to download text, images and videos of web pages.HyperText Transfer Protocol Secure (HTTPS)443This protocol does the exact same as above; however, securely using encryption.Server Message Block ()445This protocol is similar to the File Transfer Protocol (FTP); however, as well as files, SMBallows you to share devices like printers.Remote Desktop Protocol ()3389This protocol is a secure means of logging in to a system using a visual desktop interface (as opposed to the text-based limitations of the SSH protocol).
 
 We have only briefly covered the more common protocols in cybersecurity. You can consult the Service Name and Transport Protocol Port Number Registry for more information.
 
@@ -158,11 +148,11 @@ What is worth noting here is that these protocols only follow the standards. I.e
 
 Practical Challenge:
 
-Open the site attached to this task and connect to the IP address "8.8.8.8" on port "1234", and you'll receive a flag.Answer the questions belowWhat is the flag received from the challenge?Correct Answer
-###  Task 6Continue Your Learning: Extending Your Network
+Open the site attached to this task and connect to the IP address "8.8.8.8" on port "1234", and you'll receive a flag.Answer the questions belowWhat is the flag received from the challenge?
+### 
 
-Join the final room of this networking module: "Extending Your Network", to continue your learning and complete this module.Answer the questions belowTerminate the static site lab deployed in tasks 3 and 5.Correct Answer
+Join the final room of this networking module: "Extending Your Network", to continue your learning and complete this module.Answer the questions belowTerminate the static site lab deployed in tasks 3 and 5.
 
-Join the "Extending Your Network" room to continue your learning.Correct Answer
+Join the "Extending Your Network" room to continue your learning.
 ## How likely are you to recommend this room to others?
-12345678910Submit now
+12345678910
