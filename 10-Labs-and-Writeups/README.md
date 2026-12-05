@@ -3,3 +3,8 @@
 Store your TryHackMe, Hack The Box, PortSwigger, and CTF writeups here.
 
 - Use [templates/writeup-template.md](./templates/writeup-template.md) for consistent documentation.
+
+## CTF Guides (PDF)
+- [The-Complete-Capture-The-Flag-CTF-Master-Guide.pdf](./CTF-Guides/The-Complete-Capture-The-Flag-CTF-Master-Guide.pdf)
+- [Beginner_Guide_to_CTF_Tools.pdf](./CTF-Guides/Beginner_Guide_to_CTF_Tools.pdf)
+- [Offensive-Security-and-CTF-Tools-Comprehensive-Study-Guide.pdf](./CTF-Guides/Offensive-Security-and-CTF-Tools-Comprehensive-Study-Guide.pdf)
