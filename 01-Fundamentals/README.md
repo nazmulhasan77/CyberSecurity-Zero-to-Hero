@@ -10,3 +10,4 @@ Core building blocks every cybersecurity practitioner must master before moving 
 5. [05-Software-and-Data-Basics.md](./05-Software-and-Data-Basics.md) — Data representation, encoding (Base64/Hex/ASCII), Python/JS/SQL basics.
 6. [06-How-The-Web-Works.md](./06-How-The-Web-Works.md) — DNS in detail, HTTP/HTTPS in detail, and how websites work.
 7. [07-Cyber-Careers-and-Paths.md](./07-Cyber-Careers-and-Paths.md) — Offensive vs Defensive security and career paths.
+8. [Pre-Security/](./Pre-Security/) — Full detailed notes converted from all 31 Pre-Security modules.
