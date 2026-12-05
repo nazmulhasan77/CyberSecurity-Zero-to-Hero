@@ -3,6 +3,10 @@
 Store your TryHackMe, Hack The Box, PortSwigger, and CTF writeups here.
 
 - Use [templates/writeup-template.md](./templates/writeup-template.md) for consistent documentation.
+- Use [templates/pentest-report-template.md](./templates/pentest-report-template.md) for professional vulnerability reports.
+
+## Example Writeups
+- [overthewire-bandit-starter.md](./examples/overthewire-bandit-starter.md) — Linux wargame starter walkthrough.
 
 ## CTF Guides (PDF)
 - [The-Complete-Capture-The-Flag-CTF-Master-Guide.pdf](./CTF-Guides/The-Complete-Capture-The-Flag-CTF-Master-Guide.pdf)

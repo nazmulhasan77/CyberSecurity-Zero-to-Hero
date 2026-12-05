@@ -1,0 +1,9 @@
+admin
+login
+robots.txt
+sitemap.xml
+dashboard
+api
+backup
+.git
+.env

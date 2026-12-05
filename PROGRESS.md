@@ -25,3 +25,5 @@ Track your journey from **Basic** to **Advanced**!
 - [ ] Wireshark & Network Defense
 - [ ] Malware Analysis & Reverse Engineering
 - [ ] Cloud & Container Security
+- [ ] API & Mobile Security
+- [ ] Wireless Security

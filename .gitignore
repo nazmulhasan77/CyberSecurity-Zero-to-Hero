@@ -19,6 +19,7 @@ env/
 *.pcapng
 *.cap
 *.log
+!11-Scripts-and-Tools/samples/*.log
 *.ovpn
 loot/
 credentials/

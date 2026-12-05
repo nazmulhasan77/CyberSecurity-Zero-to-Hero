@@ -21,5 +21,9 @@ Educational Python scripts (standard library only — no `pip install` required)
   ```
 - [log_analyzer.py](./log_analyzer.py) — Security log analyzer for failed logins and top source IPs.
   ```bash
-  python log_analyzer.py /var/log/auth.log -n 10
+  python log_analyzer.py samples/sample_auth.log -n 10
   ```
+
+## Sample Data ([samples/](./samples/))
+- `samples/sample_auth.log` — Practice log file for `log_analyzer.py`.
+- `samples/sample_wordlist.txt` — Small wordlist for testing `dir_fuzzer.py`.

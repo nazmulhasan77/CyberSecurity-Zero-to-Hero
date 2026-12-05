@@ -1,0 +1,25 @@
+title: Suspicious Encoded PowerShell Execution
+id: 6d3b9b2e-9a41-4a1c-8c1e-2f7b1d9c4a01
+status: experimental
+description: Detects execution of PowerShell with encoded command flags often used for obfuscation.
+author: CyberSecurity Repo
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_img:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  selection_cli:
+    CommandLine|contains:
+      - ' -enc '
+      - ' -EncodedCommand '
+      - 'FromBase64String'
+  condition: selection_img and selection_cli
+falsepositives:
+  - Legitimate administrative automation scripts
+level: high
+tags:
+  - attack.execution
+  - attack.t1059.001
