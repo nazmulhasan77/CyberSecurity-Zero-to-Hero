@@ -1,6 +1,25 @@
 # 11 - Scripts and Tools
 
-Educational Python scripts for learning how security tools work under the hood.
+Educational Python scripts (standard library only — no `pip install` required) for learning how security tools work under the hood.
 
+## Scripts
 - [port_scanner.py](./port_scanner.py) — Multi-threaded TCP port scanner.
-- [hash_tool.py](./hash_tool.py) — Compute SHA-256 / MD5 / SHA-1 hashes for files or strings.
+  ```bash
+  python port_scanner.py 127.0.0.1 -s 1 -e 1024
+  ```
+- [hash_tool.py](./hash_tool.py) — Compute SHA-256 / MD5 / SHA-1 / SHA-512 hashes for strings or files.
+  ```bash
+  python hash_tool.py "hello" -a sha256
+  ```
+- [dir_fuzzer.py](./dir_fuzzer.py) — Multi-threaded HTTP directory fuzzer.
+  ```bash
+  python dir_fuzzer.py http://127.0.0.1:8000 -w wordlist.txt
+  ```
+- [banner_grabber.py](./banner_grabber.py) — TCP service banner grabber.
+  ```bash
+  python banner_grabber.py 127.0.0.1 -p 22 80 443
+  ```
+- [log_analyzer.py](./log_analyzer.py) — Security log analyzer for failed logins and top source IPs.
+  ```bash
+  python log_analyzer.py /var/log/auth.log -n 10
+  ```
