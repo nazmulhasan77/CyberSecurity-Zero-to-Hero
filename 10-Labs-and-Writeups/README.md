@@ -7,6 +7,8 @@ Store your TryHackMe, Hack The Box, PortSwigger, and CTF writeups here.
 
 ## Example Writeups
 - [overthewire-bandit-starter.md](./examples/overthewire-bandit-starter.md) — Linux wargame starter walkthrough.
+- [web-exploitation-walkthrough.md](./examples/web-exploitation-walkthrough.md) — Web lab walkthrough (SQLi + XSS + IDOR).
+- [linux-privesc-walkthrough.md](./examples/linux-privesc-walkthrough.md) — Linux machine walkthrough (Nmap → Foothold → Root).
 
 ## CTF Guides (PDF)
 - [The-Complete-Capture-The-Flag-CTF-Master-Guide.pdf](./CTF-Guides/The-Complete-Capture-The-Flag-CTF-Master-Guide.pdf)
